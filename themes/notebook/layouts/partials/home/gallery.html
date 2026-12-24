@@ -4,12 +4,29 @@
 {{ range .photos }}{{ $p := . }}
 {{ with resources.Get (printf "images/gallery/%s" .image) }}
 {{ $img := .Resize "x720 jpg q80" }}
+{{ $large := $img }}
+{{ with $p.large }}{{ with resources.Get (printf "media/albums/homepage/%s" .) }}{{ $large = .Fit "1800x1800 jpg q82" }}{{ end }}{{ end }}
 <figure class="gal-fig">
+<a class="gal-open" href="{{ $large.RelPermalink }}" data-photo data-w="{{ $large.Width }}" data-h="{{ $large.Height }}" aria-label="View larger: {{ $p.alt }}">
 <img class="gal-img" src="{{ $img.RelPermalink }}" width="{{ div $img.Width 2 }}" height="360" loading="lazy" alt="{{ $p.alt }}">
+</a>
 <figcaption>{{ partial "md.html" $p.caption }}</figcaption>
 </figure>
 {{ end }}
 {{ end }}
 </div>
+<dialog class="lb lb-photo" id="photo-dialog" aria-label="Photo">
+<div class="lb-inner" data-backdrop>
+<button type="button" class="lb-close" data-close aria-label="Close photo">×</button>
+<figure class="lbp-fig" data-backdrop>
+<div class="lbp-stage" data-backdrop>
+<img class="lbp-img" src="" alt="">
+<button type="button" class="lbp-nav lbp-prev" data-step="-1" aria-label="Previous photo">‹</button>
+<button type="button" class="lbp-nav lbp-next" data-step="1" aria-label="Next photo">›</button>
+</div>
+<figcaption class="lbp-cap"></figcaption>
+</figure>
+</div>
+</dialog>
 </section>
 {{ end }}
