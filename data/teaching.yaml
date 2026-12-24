@@ -1,15 +1,17 @@
 # Teaching section. Text fields take Markdown.
-lead: 'I teach the process I use myself. Part of that is preparing students to be frustrated, and showing them what to do next.'
+lead: 'Many of my students had never taken a private lesson before college. I meet them where they are, and we go from there.'
 
 how:
   title: 'How I teach'
   items:
-    - title: 'A teacher is a helper.'
-      text: 'I never say "bad." I say "we need to work on this," and I don''t let up.'
-    - title: 'Students fix it themselves.'
-      text: 'A lesson worked when a student corrects something before I say a word.'
-    - title: "The composer's why."
-      text: 'We get into the details of a piece and the intention behind them. Curiosity comes before clean technique.'
+    - title: 'I build students up.'
+      text: "I tell students what they do well, and I'm specific about it. I also find their weaknesses, and we work on those until they aren't weaknesses anymore."
+    - title: 'Listen.'
+      text: 'My students listen to a lot of recordings. They know I expect it, and they know it really helps. We talk about what they heard in the lesson, and sometimes we listen together. When one student took on Schumann this fall, that meant a crash course in Romantic music: Mahler, Strauss, Wagner, Liszt, Chopin and Brahms.'
+    - title: 'Slow down and think.'
+      text: 'Most problems on the saxophone start in the head, and the fix is often one small adjustment. Students learn to run a checklist: air speed, air pressure, tongue position, hand position, fingering.'
+    - title: 'Play classical and jazz.'
+      text: 'Every saxophonist should be able to do both, especially the future teachers.'
 
 what:
   title: 'What I teach'
