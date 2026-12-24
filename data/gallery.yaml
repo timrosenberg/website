@@ -1,24 +1,30 @@
 # Photo strip under the CV. Scrolls sideways. Images are files in assets/images/gallery/.
 # Captions never name students.
+# caption: short, under the photo in the strip. caption_large: shown in the large view (falls back to caption).
 # large: the full-size original in assets/media/albums/homepage/, shown when a photo is clicked.
 photos:
   - image: 01-sax-camp.jpg
     large: 01-2023-sax-camp-full-ensemble.jpg
     alt: 'The 2023 Stetson Saxophone Workshop combined ensemble'
-    caption: 'The 2023 Stetson Saxophone Workshop combined ensemble. 77 saxophonists!'
+    caption: 'The 2023 Stetson Saxophone Workshop combined ensemble.'
+    caption_large: 'The 2023 Stetson Saxophone Workshop combined ensemble. 77 saxophonists!'
   - image: 03-hippocrene.jpg
     large: 03-hippocrene-quartet-2023.jpg
     alt: 'The Hippocrene Saxophone Quartet in 2023'
-    caption: 'The Hippocrene Saxophone Quartet in 2023. Left to right: Jeremy Williamson, George Weremchuck, Brian Smithers, Timothy Rosenberg.'
+    caption: 'The Hippocrene Saxophone Quartet in 2023.'
+    caption_large: 'The Hippocrene Saxophone Quartet in 2023. Left to right: Jeremy Williamson, George Weremchuck, Brian Smithers, Timothy Rosenberg.'
   - image: 04-bcu-studio.jpg
     large: 04-b-cu-studio.jpg
     alt: 'Members of the 2019 Bethune-Cookman Saxophone Studio'
-    caption: 'Members of the 2019 Bethune-Cookman Saxophone Studio.'
+    caption: 'The 2019 Bethune-Cookman Saxophone Studio.'
+    caption_large: 'Members of the 2019 Bethune-Cookman Saxophone Studio.'
   - image: 06-full-sail.jpg
     large: 06-full-sail-recording-session.jpg
     alt: 'Recording soprano saxophone at Full Sail University'
-    caption: 'Laying down some soprano saxophone tracks in the recording studios at Full Sail University.'
+    caption: 'Recording soprano saxophone at Full Sail University.'
+    caption_large: 'Laying down some soprano saxophone tracks in the recording studios at Full Sail University.'
   - image: 09-royannais.jpg
     large: 09-rosenberg-royannais.jpg
     alt: 'Damien Royannais giving Tim a lesson in 2004'
-    caption: 'French saxophonist Damien Royannais giving a lesson to Timothy Rosenberg at the 2004 Université Européenne de Saxophone in Gap, France. Note: Timothy does not use this particular technique to teach air support. The French are very friendly.'
+    caption: 'A lesson with Damien Royannais in Gap, France, 2004.'
+    caption_large: 'French saxophonist Damien Royannais giving a lesson to Timothy Rosenberg at the 2004 Université Européenne de Saxophone in Gap, France. Note: Timothy does not use this particular technique to teach air support. The French are very friendly.'

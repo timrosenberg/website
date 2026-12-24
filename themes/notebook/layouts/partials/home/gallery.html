@@ -11,6 +11,7 @@
 <img class="gal-img" src="{{ $img.RelPermalink }}" width="{{ div $img.Width 2 }}" height="360" loading="lazy" alt="{{ $p.alt }}">
 </a>
 <figcaption>{{ partial "md.html" $p.caption }}</figcaption>
+{{ with $p.caption_large }}<template class="gal-cap-large">{{ partial "md.html" . }}</template>{{ end }}
 </figure>
 {{ end }}
 {{ end }}

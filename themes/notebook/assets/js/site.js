@@ -98,7 +98,9 @@
       var t = ++token;
       var a = links[current];
       var thumb = a.querySelector('img');
-      var fc = a.closest('figure') && a.closest('figure').querySelector('figcaption');
+      var f = a.closest('figure');
+      // The large view uses the longer caption when there is one.
+      var fc = f && (f.querySelector('template.gal-cap-large') || f.querySelector('figcaption'));
       fig.classList.add('lbp-hide');
       Promise.all([load(a.getAttribute('href')), wait(still.matches ? 0 : 150)]).then(function (r) {
         if (t !== token) return;
