@@ -11,4 +11,4 @@ links:
   - {name: 'Facebook', url: 'https://www.facebook.com/timothyrosenberg'}
 ---
 
-Send me your questions, thoughts, dream journals, hopes, _fears_, recipes, secrets, short stories, manifestoes, poems, or jokes. Really good jokes.
+Send me your questions, thoughts, dream journals, hopes, _fears_, recipes, secrets, short stories, manifestoes, poems, or jokes. Really **good** jokes.
