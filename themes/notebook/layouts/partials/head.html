@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+<script>if (/[?&]dark\b/.test(location.search)) document.documentElement.dataset.theme = "dark";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{ $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) }}
 <title>{{ $title }}</title>
@@ -11,11 +12,16 @@
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 {{ with .Resources.GetMatch "featured.*" }}{{ with .Resize "1200x jpg q80" }}<meta property="og:image" content="{{ .Permalink }}">{{ end }}{{ end }}
-<meta name="theme-color" content="#1B5E45">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1B5E45" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#164D39" media="(prefers-color-scheme: dark)">
 {{ range .AlternativeOutputFormats }}{{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}{{ end }}
 {{ $fonts := resources.Get "css/fonts.css" }}
 {{ $site := resources.Get "css/site.css" }}
-{{ $css := slice $fonts $site | resources.Concat "css/bundle.css" | minify | fingerprint }}
+{{ $dark := (resources.Get "css/dark.css").Content }}
+{{ $darkMedia := printf "@media (prefers-color-scheme: dark) {\n%s\n}\n" (replace $dark "DARK" ":root:not([data-theme=\"light\"])") | resources.FromString "css/dark-media.css" }}
+{{ $darkForced := replace $dark "DARK" ":root[data-theme=\"dark\"]" | resources.FromString "css/dark-forced.css" }}
+{{ $css := slice $fonts $site $darkMedia $darkForced | resources.Concat "css/bundle.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 <link rel="preload" href="/fonts/petrona-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/lora-400-latin.woff2" as="font" type="font/woff2" crossorigin>

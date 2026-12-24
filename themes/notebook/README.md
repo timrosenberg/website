@@ -33,3 +33,7 @@ Homepage images go in `assets/images/` (in the folder each data file names). Hug
 ## Privacy
 
 Fonts are served from this site. Videos open in YouTube's privacy-enhanced player (youtube-nocookie.com) only when someone presses play. There is no analytics code.
+
+## Dark mode
+
+The site follows each visitor's system setting for light or dark. The dark colours are in `themes/notebook/assets/css/dark.css`. Add `?dark` to any address to see the dark version on a device set to light.
