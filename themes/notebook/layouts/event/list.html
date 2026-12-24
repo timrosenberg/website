@@ -1,0 +1,33 @@
+{{ define "main" }}
+<main id="content" class="wrap page post">
+<section class="sec sec--last post-sec" aria-labelledby="record-h">
+<div class="post-meta">
+<h1 id="record-h" class="post-back">{{ .Title }}</h1>
+</div>
+<div class="post-body">
+{{ with .Params.lead }}<p class="lead post-list-lead">{{ partial "md.html" . }}</p>{{ end }}
+{{ range (where .Pages "Date.Year" "gt" 0).GroupByDate "2006" }}
+<h2 class="rec-year">{{ .Key }}</h2>
+<ol class="recs">
+{{ range .Pages }}
+{{ $kind := "Concert" }}
+{{ if in (.Params.tags | default slice) "Conferences" }}{{ $kind = "Conference" }}{{ else if in .Title "Workshop" }}{{ $kind = "Workshop" }}{{ end }}
+{{ with .Params.record_label }}{{ $kind = . }}{{ end }}
+{{ $where := .Params.location }}
+{{ with .Params.address.city }}{{ $where = printf "%s, %s" $where . }}{{ end }}
+{{ with .Params.address.region }}{{ $where = printf "%s, %s" $where . }}{{ end }}
+<li class="rec"><a href="{{ .RelPermalink }}">
+<time class="rec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</time>
+<span class="rec-main">
+<span class="rec-title">{{ .Title }}</span>
+<span class="rec-where">{{ $kind }}{{ with $where }} · {{ . }}{{ end }}</span>
+{{ with .Params.summary }}<span class="rec-dek">{{ partial "md.html" . }}</span>{{ else }}{{ with .Summary }}<span class="rec-dek">{{ . | plainify | truncate 220 }}</span>{{ end }}{{ end }}
+</span>
+</a></li>
+{{ end }}
+</ol>
+{{ end }}
+</div>
+</section>
+</main>
+{{ end }}

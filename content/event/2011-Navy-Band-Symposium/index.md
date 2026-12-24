@@ -1,5 +1,6 @@
 ---
 title: "International Saxophone Symposium Hosted by the U.S. Navy Band"
+slug: international-saxophone-symposium-hosted-by-the-u-s-navy-band-2011
 event: International Saxophone Symposium Hosted by the U.S. Navy Band
 event_url: 
 location: George Mason University

@@ -24,3 +24,5 @@ education:
   - {title: 'DMA, Saxophone Performance', where: 'Michigan State University · 2010', seal: msu-seal.png, seal_alt: 'Michigan State University seal'}
   - {title: 'MM, Saxophone Performance', where: 'Michigan State University · 2008', seal: msu-seal.png, seal_alt: 'Michigan State University seal'}
   - {title: 'BM, Music Performance and Education', where: 'Ithaca College · 2005', seal: ithaca-college-seal.png, seal_alt: 'Ithaca College seal'}
+# A line under Education. Markdown is fine.
+more: '[See the full record](/record/) of conferences and concerts.'

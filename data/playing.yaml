@@ -10,6 +10,7 @@ coming_up:
     - 'Feb. 20, 2027 · Faculty recital, Stetson'
     - 'June 2027 · Workshop faculty recital'
     - 'Spring 2028 · NASA Biennial Conference'
+  more: {label: 'See the full record', url: '/record/'}
 
 recordings:
   title: 'Recordings'

@@ -2,7 +2,7 @@
 <main id="content" class="wrap page">
 <article class="article">
 <header class="article-head">
-<a class="crumb" href="/event/">Events</a>
+<a class="crumb" href="/record/">Record</a>
 <h1>{{ .Title }}</h1>
 <p class="article-date muted">{{ partial "apdate.html" (dict "date" .Date "day" true) }}{{ with .Params.location }} · {{ . }}{{ end }}{{ with .Params.address.city }}, {{ . }}{{ end }}{{ with .Params.address.region }}, {{ . }}{{ end }}</p>
 </header>

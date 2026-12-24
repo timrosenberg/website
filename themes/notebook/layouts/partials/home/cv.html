@@ -6,6 +6,7 @@
 {{ range .experience }}{{ partial "home/cv-row.html" . }}{{ end }}
 <h3 class="cv-gap">Education</h3>
 {{ range .education }}{{ partial "home/cv-row.html" . }}{{ end }}
+{{ with .more }}<p class="cv-more">{{ partial "md.html" . }}</p>{{ end }}
 </div>
 </section>
 {{ end }}

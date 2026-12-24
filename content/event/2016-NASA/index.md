@@ -1,5 +1,6 @@
 ---
 title: "North American Saxophone Alliance Biennial Conference"
+slug: north-american-saxophone-alliance-biennial-conference-2016
 event: North American Saxophone Alliance Biennial Conference
 event_url: https://www.saxophonealliance.org/assets/2016/2016-NASA-Conference-Program-Book.pdf
 location: Texas Tech University

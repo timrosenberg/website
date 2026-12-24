@@ -1,5 +1,6 @@
 ---
 title: "North American Saxophone Alliance Region 6 Conference"
+slug: north-american-saxophone-alliance-region-6-conference-2017
 event: North American Saxophone Alliance Region 6 Conference
 event_url: 
 location: Valdosta State University

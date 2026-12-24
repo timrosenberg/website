@@ -16,7 +16,7 @@
 {{ end }}
 </div>
 <div class="grid grid-260 lists">
-{{ with .coming_up }}<div><h3>{{ .title }}</h3>{{ range $i, $e := .items }}{{ if $i }}<br>{{ end }}{{ partial "md.html" $e }}{{ end }}</div>{{ end }}
+{{ with .coming_up }}<div><h3>{{ .title }}</h3>{{ range $i, $e := .items }}{{ if $i }}<br>{{ end }}{{ partial "md.html" $e }}{{ end }}{{ with .more }}<br><a class="acc-link" href="{{ .url }}">{{ .label }}</a>{{ end }}</div>{{ end }}
 {{ with .recordings }}<div><h3>{{ .title }}</h3>{{ range $i, $e := .items }}{{ if $i }}<br>{{ end }}<a class="acc-link" href="{{ .url }}"><i>{{ .title }}</i></a>, {{ .note }}{{ end }}</div>{{ end }}
 </div>
 </div>

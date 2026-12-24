@@ -1,5 +1,6 @@
 ---
 title: "University of Central Florida SaxFest"
+slug: university-of-central-florida-saxfest-2018
 event: University of Central Florida SaxFest
 event_url: 
 location: The University of Central Florida
