@@ -2,20 +2,19 @@
 # Each entry: date (typed as you want it shown), label, context (the grey line), text (Markdown).
 # placeholder: true shows the entry in grey with a dashed edge, for lines still to write.
 entries:
-  - date: 'Dec. 21, 2026'
+  - date: 'Aug. 21, 2026'
     label: 'Practicing'
     context: 'Recital, Feb. 20, 2027'
-    text: 'Rehearsals with Kristie Born start in January. The program mixes electro-acoustic pieces with works for saxophone and piano. <span class="muted">Stetson University, 7:30 PM.</span>'
-  - date: 'Dec. 21, 2026'
+    text: 'Works by Wanamaker, Metcalff, Peacocke, O''Riordan, and Rito. Rehearsals with Kristie Born start in January. <span class="muted">Stetson University, 7:30 PM.</span>'
+  - date: 'Oct. 6, 2026'
     label: 'Building'
-    context: 'SaxRep'
-    text: 'A home for the repertoire, curriculum and reading I want my students to know about. Études and listening by level, with recordings linked to the works. [saxrep.com](https://saxrep.com/)'
-  - date: 'Dec. 21, 2026'
+    context: '[SaxRep.com](https://saxrep.com)'
+    text: 'A home for the repertoire, curriculum, listening, and reading I want my students to know about. Visit [saxrep.com](https://saxrep.com/).'
+  - date: 'Dec. 10, 2026'
     label: 'Planning'
-    context: 'Sax Camp, June 2027'
-    text: 'The 2027 workshop runs 21 to 26 June. <span class="todo">[A line on the theme, once you can share it.]</span> [More on the workshop](#workshop)'
-  - date: '[Date]'
-    label: 'Rabbit hole'
-    context: '[Month]'
-    placeholder: true
-    text: "[Something you're reading, listening to or chasing right now, in a sentence or two, with a link.]"
+    context: 'Saxophone Workshop, June 2027'
+    text: 'The 2027 saxophone workshop takes place 21 to 26 June. The workshop theme is TBD; but, stay tuned. [More on the workshop](#workshop)'
+  - date: 'Nov. 8, 2026'
+    label: 'Reading'
+    context: ' '
+    text: "Maggie O'Farrell's [_Land_](https://www.amazon.com/dp/0593320646?tag=timothyrosenb-20), a novel. "
