@@ -167,7 +167,7 @@ h2 { font-family: var(--display); }
 .app-icon { width: 64px; height: 64px; border-radius: 14px; }
 .app-icon--bleed { width: 72px; height: 72px; margin: -4px; border-radius: 0; }
 .app-icon--tile { background: #FFFFFF; box-shadow: 0 1px 6px rgba(0,0,0,0.14); }
-.app-title-link { align-self: flex-start; font-family: var(--display); font-size: 34px; line-height: 1.1; color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.app-title-link { display: inline-block; font-family: var(--display); font-size: 34px; line-height: 1.1; color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .app-sub { margin: 0; font-family: var(--lead); font-size: 24px; line-height: 1.4; }
 .app-sub a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .app-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 4px; font-size: 18px; }
@@ -347,7 +347,13 @@ h1.post-back { margin-top: 0; }
   .post-head h1 { font-size: 38px; }
   .post-featured img { max-height: 420px; }
   .prose { font-size: 19px; }
-  .app--page .app-shot, .app--wide .app-shot { flex-basis: 100%; width: 100%; }
+  /* Phones: app name first, then the screenshot, then the rest of the card. */
+  .app { flex-direction: column; align-items: stretch; gap: 14px; }
+  .app-text { display: contents; }
+  .app-head { order: -1; }
+  .app-shot { flex: none; margin: 6px 0; }
+  .app--page .app-shot, .app--wide .app-shot { width: 100%; }
+  .app--phone .app-shot { align-self: flex-start; }
 }
 @media (max-width: 560px) {
   .perf-grid { grid-template-columns: 1fr; }
