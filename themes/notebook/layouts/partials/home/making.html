@@ -16,7 +16,7 @@
 {{ range .text }}<p class="note">{{ partial "md.html" . }}</p>{{ end }}
 {{ if or .button .more }}
 <div class="app-actions">
-{{ with .button }}<a class="btn" href="{{ .url }}">{{ .label }}</a>{{ end }}
+{{ with .button }}{{ $badge := "" }}{{ if eq .badge "app-store" }}{{ $badge = resources.Get "images/app-store-badge.svg" }}{{ end }}{{ if $badge }}<a class="app-store-badge" href="{{ .url }}"><img src="{{ $badge.RelPermalink }}" width="144" height="48" alt="Download on the App Store"></a>{{ else }}<a class="btn" href="{{ .url }}">{{ .label }}</a>{{ end }}{{ end }}
 {{ with .more }}<a class="acc-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
 </div>
 {{ end }}

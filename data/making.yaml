@@ -20,7 +20,7 @@ apps:
     text:
       - "Rush Music is a lightweight front end to Apple's iOS Music app with a narrow focus on search. It is for people who love *their* music."
       - 'Built for iPhone. Works with your Apple Music subscription.'
-    button: {label: 'View on the App Store', url: 'https://apps.apple.com/us/app/rush-music/id6753316566'}
+    button: {label: 'View on the App Store', url: 'https://apps.apple.com/us/app/rush-music/id6753316566', badge: 'app-store'}
     more: {label: 'Why I built Rush Music', url: '/post/introducing-rush-music/'}
   - name: 'Cadenza'
     icon: cadenza-icon.png
