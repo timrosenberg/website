@@ -10,7 +10,7 @@
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{ with .Resources.GetMatch "featured.*" }}{{ with .Resize "1200x webp q80" }}<meta property="og:image" content="{{ .Permalink }}">{{ end }}{{ end }}
+{{ with .Resources.GetMatch "featured.*" }}{{ with .Resize "1200x jpg q80" }}<meta property="og:image" content="{{ .Permalink }}">{{ end }}{{ end }}
 <meta name="theme-color" content="#1B5E45">
 {{ range .AlternativeOutputFormats }}{{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}{{ end }}
 {{ $fonts := resources.Get "css/fonts.css" }}
