@@ -11,7 +11,13 @@
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{ with .Resources.GetMatch "featured.*" }}{{ with .Resize "1200x jpg q80" }}<meta property="og:image" content="{{ .Permalink }}">{{ end }}{{ end }}
+{{/* Share image: the page's featured image, or the home page photo cropped to 1200x630. */}}
+{{ $og := "" }}
+{{ with .Resources.GetMatch "featured.*" }}{{ $og = .Fit "1200x1200 jpg q80" }}{{ else }}{{ with resources.Get "images/tim-hall-white.jpg" }}{{ $og = .Fill "1200x630 jpg q80 Top" }}{{ end }}{{ end }}
+{{ with $og }}<meta property="og:image" content="{{ .Permalink }}">
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+<meta name="twitter:card" content="summary_large_image">{{ end }}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1B5E45" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B2C20" media="(prefers-color-scheme: dark)">
@@ -26,3 +32,4 @@
 <link rel="preload" href="/fonts/petrona-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/lora-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
