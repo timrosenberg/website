@@ -17,7 +17,7 @@
 {{ with .Params.address.city }}{{ $where = printf "%s, %s" $where . }}{{ end }}
 {{ with .Params.address.region }}{{ $where = printf "%s, %s" $where . }}{{ end }}
 <li class="rec"><a href="{{ .RelPermalink }}">
-<time class="rec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</time>
+<time class="rec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ index (slice "Jan." "Feb." "March" "April" "May" "June" "July" "Aug." "Sept." "Oct." "Nov." "Dec.") (sub .Date.Month 1) }} {{ .Date.Day }}</time>
 <span class="rec-main">
 <span class="rec-title">{{ .Title }}</span>
 <span class="rec-where">{{ $kind }}{{ with $where }} · {{ . }}{{ end }}</span>
