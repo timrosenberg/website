@@ -384,3 +384,7 @@ h1.post-back { margin-top: 0; }
 .cv-more a { color: var(--accent); }
 .prose .yt-btn { text-decoration: none; }
 .prose .yt-btn:hover { color: var(--bg); }
+.rec-mark { display: inline-block; width: 0.5em; height: 0.5em; margin-right: 0.4em; border-radius: 50%; vertical-align: 0.08em; box-sizing: border-box; }
+.rec-mark--concert { background: var(--accent); }
+.rec-mark--conference { border: 1.5px solid var(--accent); }
+.rec-mark--workshop { background: var(--muted); }
