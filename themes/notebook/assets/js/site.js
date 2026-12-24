@@ -75,23 +75,48 @@
   var links = Array.prototype.slice.call(document.querySelectorAll('[data-photo]'));
   if (pdialog && typeof pdialog.showModal === 'function' && links.length) {
     var img = pdialog.querySelector('.lbp-img');
+    var fig = pdialog.querySelector('.lbp-fig');
     var cap = pdialog.querySelector('.lbp-cap');
     var prev = pdialog.querySelector('.lbp-prev');
     var next = pdialog.querySelector('.lbp-next');
     var current = 0;
-    var photo = lightbox(pdialog, function () { img.removeAttribute('src'); });
+    var token = 0;
+    var photo = lightbox(pdialog, function () { token++; img.removeAttribute('src'); });
 
+    var load = function (src) {
+      var el = new Image();
+      el.src = src;
+      if (el.decode) return el.decode().then(function () { return el; }, function () { return el; });
+      return new Promise(function (done) { el.onload = el.onerror = function () { done(el); }; });
+    };
+    var wait = function (ms) { return new Promise(function (done) { setTimeout(done, ms); }); };
+
+    // Fade the current photo and caption out, wait until the next photo is decoded,
+    // then swap both at once and fade them back in, so the caption never runs ahead.
     var show = function (i) {
       current = (i + links.length) % links.length;
+      var t = ++token;
       var a = links[current];
       var thumb = a.querySelector('img');
-      var fig = a.closest('figure');
-      var fc = fig && fig.querySelector('figcaption');
-      img.src = a.getAttribute('href');
-      img.width = parseInt(a.getAttribute('data-w'), 10) || 0;
-      img.height = parseInt(a.getAttribute('data-h'), 10) || 0;
-      img.alt = thumb ? thumb.alt : '';
-      cap.innerHTML = fc ? fc.innerHTML : '';
+      var fc = a.closest('figure') && a.closest('figure').querySelector('figcaption');
+      fig.classList.add('lbp-hide');
+      Promise.all([load(a.getAttribute('href')), wait(still.matches ? 0 : 150)]).then(function (r) {
+        if (t !== token) return;
+        var el = r[0];
+        el.className = 'lbp-img';
+        el.width = parseInt(a.getAttribute('data-w'), 10) || el.naturalWidth;
+        el.height = parseInt(a.getAttribute('data-h'), 10) || el.naturalHeight;
+        el.alt = thumb ? thumb.alt : '';
+        img.replaceWith(el);
+        img = el;
+        cap.innerHTML = fc ? fc.innerHTML : '';
+        requestAnimationFrame(function () { fig.classList.remove('lbp-hide'); });
+        // Warm the neighbors so the next tap is quick.
+        [current - 1, current + 1].forEach(function (n) {
+          var l = links[(n + links.length) % links.length];
+          (new Image()).src = l.getAttribute('href');
+        });
+      });
       prev.hidden = next.hidden = links.length < 2;
     };
 

@@ -224,6 +224,9 @@ h2 { font-family: var(--display); }
 .gal-open { display: block; cursor: zoom-in; }
 .lb-photo { max-width: 1240px; }
 .lbp-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lbp-fig { transition: opacity 150ms ease; }
+.lbp-fig.lbp-hide { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .lbp-fig { transition: none; } }
 .lbp-stage { position: relative; display: flex; justify-content: center; width: 100%; }
 .lbp-img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 200px); max-height: calc(100dvh - 200px); object-fit: contain; background: #000000; }
 .lbp-cap { max-width: 760px; font-size: 17px; line-height: 1.5; color: #E6EAE8; text-align: center; }
