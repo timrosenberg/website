@@ -210,6 +210,11 @@ h2 { font-family: var(--display); }
 /* Video lightbox */
 .lb { width: 100%; max-width: 1000px; padding: 0; border: 0; background: transparent; overflow: visible; }
 .lb::backdrop { background: rgba(10,20,15,0.86); }
+.lb[open], .lb[open]::backdrop { animation: lb-in 200ms ease-out; }
+.lb.closing, .lb.closing::backdrop { animation: lb-out 200ms ease-in forwards; }
+@keyframes lb-in { from { opacity: 0; } }
+@keyframes lb-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lb, .lb::backdrop { animation: none !important; } }
 .lb-inner { position: relative; padding: 0 24px; }
 .lb-close { position: absolute; top: -52px; right: 24px; width: 44px; height: 44px; border: 0; border-radius: 22px; background: #FFFFFF; color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
 .lb-frame { position: relative; aspect-ratio: 16 / 9; background: #000000; }

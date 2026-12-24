@@ -23,9 +23,20 @@
     return null;
   }
 
-  function close() {
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function finish() {
+    dialog.classList.remove('closing');
     frame.innerHTML = '';
     if (dialog.open) dialog.close();
+  }
+
+  // Fade out for 200 ms, then close and remove the player so the video stops.
+  function close() {
+    if (!dialog.open || dialog.classList.contains('closing')) return;
+    if (still.matches) { finish(); return; }
+    dialog.classList.add('closing');
+    setTimeout(finish, 200);
   }
 
   document.addEventListener('click', function (ev) {
@@ -49,5 +60,6 @@
   dialog.addEventListener('click', function (ev) {
     if (ev.target === dialog || ev.target.closest('[data-close]')) close();
   });
-  dialog.addEventListener('close', function () { frame.innerHTML = ''; });
+  dialog.addEventListener('cancel', function (ev) { ev.preventDefault(); close(); });
+  dialog.addEventListener('close', function () { dialog.classList.remove('closing'); frame.innerHTML = ''; });
 })();
