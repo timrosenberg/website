@@ -1,0 +1,10 @@
+{{- /* Markdown images. A page image is resized; a title becomes a caption. */ -}}
+{{- $src := .Destination -}}
+{{- $w := 0 }}{{ $h := 0 -}}
+{{- with .Page.Resources.GetMatch .Destination -}}
+{{- if and (in (slice "image/jpeg" "image/png") .MediaType.Type) (gt .Width 1600) -}}{{- $r := .Resize "1600x jpg q82" -}}{{- $src = $r.RelPermalink }}{{ $w = $r.Width }}{{ $h = $r.Height -}}
+{{- else if in (slice "image/jpeg" "image/png" "image/gif") .MediaType.Type -}}{{- $src = .RelPermalink }}{{ $w = .Width }}{{ $h = .Height -}}
+{{- else -}}{{- $src = .RelPermalink -}}{{- end -}}
+{{- end -}}
+{{- $img := printf `<img src="%s" alt="%s"%s loading="lazy">` $src (.Text | plainify) (cond (gt $w 0) (printf ` width="%d" height="%d"` $w $h) "") -}}
+{{- if .Title -}}</p><figure class="post-figure">{{ $img | safeHTML }}<figcaption>{{ .Title | markdownify }}</figcaption></figure><p>{{- else -}}{{ $img | safeHTML }}{{- end -}}

@@ -1,0 +1,29 @@
+{{ define "main" }}
+<main id="content" class="wrap page post">
+<article class="sec sec--last post-sec">
+<aside class="post-meta" aria-label="About this post">
+<a class="post-back" href="/post/">Writing</a>
+{{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</time>{{ end }}
+<span>{{ .ReadingTime }} min read</span>
+{{ with .Params.tags }}<span class="post-tags">{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ (printf "/tag/%s/" (urlize $t)) }}">{{ $t }}</a>{{ end }}</span>{{ end }}
+</aside>
+<div class="post-body">
+<header class="post-head">
+<h1>{{ .Title }}</h1>
+{{ $dek := .Params.subtitle | default .Params.description | default .Params.summary }}
+{{ with $dek }}<p class="lead post-dek">{{ partial "md.html" . }}</p>{{ end }}
+</header>
+{{ $show := true }}{{ with .Params.image }}{{ if .preview_only }}{{ $show = false }}{{ end }}{{ end }}
+{{ if $show }}{{ with .Resources.GetMatch "featured.*" }}{{ $img := .Fit "1600x1600 jpg q82" }}<figure class="post-figure post-featured"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="">{{ with $.Params.image.caption }}<figcaption>{{ partial "md.html" . }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+<div class="prose post-prose">
+{{ .Content }}
+</div>
+<nav class="post-nav" aria-label="More writing">
+{{ with .PrevInSection }}<a class="post-nav-link" href="{{ .RelPermalink }}" rel="prev"><span class="post-nav-dir">Older</span><span class="post-nav-title">{{ .Title }}</span></a>{{ end }}
+{{ with .NextInSection }}<a class="post-nav-link post-nav-link--newer" href="{{ .RelPermalink }}" rel="next"><span class="post-nav-dir">Newer</span><span class="post-nav-title">{{ .Title }}</span></a>{{ end }}
+</nav>
+<a class="acc-link post-all" href="/post/">All posts</a>
+</div>
+</article>
+</main>
+{{ end }}
