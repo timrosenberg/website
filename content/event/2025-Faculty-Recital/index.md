@@ -8,6 +8,7 @@ summary: "I performed Lili Boulanger's _Nocturne_, William Bolcom's _Lilith_, Jo
 summary_on_page: false
 date: 2025-03-15T19:30:00-04:00
 record_label: Concert
+featured_alt: "Tim Rosenberg and pianist performing in Lee Chapel"
 ---
 
 ### Program
