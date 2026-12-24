@@ -16,14 +16,14 @@
 {{ $where := .Params.location }}
 {{ with .Params.address.city }}{{ $where = printf "%s, %s" $where . }}{{ end }}
 {{ with .Params.address.region }}{{ $where = printf "%s, %s" $where . }}{{ end }}
-<li class="rec"><a href="{{ .RelPermalink }}">
+<li class="rec">{{ if .RelPermalink }}<a href="{{ .RelPermalink }}">{{ else }}<div class="rec-row">{{ end }}
 <time class="rec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ index (slice "Jan." "Feb." "March" "April" "May" "June" "July" "Aug." "Sept." "Oct." "Nov." "Dec.") (sub .Date.Month 1) }} {{ .Date.Day }}</time>
 <span class="rec-main">
 <span class="rec-title">{{ .Title }}</span>
 <span class="rec-where">{{ $kind }}{{ with $where }} · {{ . }}{{ end }}</span>
 {{ with .Params.summary }}<span class="rec-dek">{{ partial "md.html" . }}</span>{{ else }}{{ with .Summary }}<span class="rec-dek">{{ . | plainify | truncate 220 }}</span>{{ end }}{{ end }}
 </span>
-</a></li>
+{{ if .RelPermalink }}</a>{{ else }}</div>{{ end }}</li>
 {{ end }}
 </ol>
 {{ end }}

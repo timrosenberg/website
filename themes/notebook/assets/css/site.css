@@ -369,7 +369,7 @@ h1.post-back { margin-top: 0; }
 .rec-year { margin: 48px 0 0; font-family: var(--display); font-weight: 400; font-size: 28px; line-height: 1.2; color: var(--ink); }
 .recs { list-style: none; max-width: 760px; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--ink); }
 .rec { border-bottom: 1px solid var(--rule); }
-.rec a { display: flex; gap: 8px 32px; padding: 20px 0; color: inherit; text-decoration: none; }
+.rec a, .rec-row { display: flex; gap: 8px 32px; padding: 20px 0; color: inherit; text-decoration: none; }
 .rec-date { flex: 0 0 96px; font-family: var(--lead); font-size: 18px; line-height: 1.4; color: var(--muted); }
 .rec-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .rec-title { font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.3; color: var(--ink); }
@@ -377,7 +377,7 @@ h1.post-back { margin-top: 0; }
 .rec-dek { color: var(--soft); }
 .rec a:hover .rec-title { color: var(--accent); }
 @media (max-width: 720px) {
-  .rec a { flex-direction: column; }
+  .rec a, .rec-row { flex-direction: column; }
   .rec-date { flex: none; }
 }
 .cv-more { margin: 32px 0 0; }
