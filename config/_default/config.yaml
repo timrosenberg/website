@@ -39,17 +39,9 @@ imaging:
 
 ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$, .DS_Store]
 
-# Old Wowchemy starter pages that the new site does not show.
+# Old pages the new site does not show.
 # The files stay in the repo; they just aren't built.
 cascade:
-  - _target: {path: '/publication'}
-    _build: {render: never, list: never, publishResources: false}
-  - _target: {path: '/publication/**'}
-    _build: {render: never, list: never, publishResources: false}
-  - _target: {path: '/slides'}
-    _build: {render: never, list: never, publishResources: false}
-  - _target: {path: '/slides/**'}
-    _build: {render: never, list: never, publishResources: false}
   - _target: {path: '/authors'}
     _build: {render: never, list: never, publishResources: false}
   - _target: {path: '/authors/**'}
