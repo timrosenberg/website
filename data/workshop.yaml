@@ -2,7 +2,7 @@
 # shirt is a file in assets/images/shirts/. bg is the colour behind the shirt image.
 # teaser: true draws the animated question mark instead of a shirt.
 lead: "The [Stetson Saxophone Workshop](https://www.stetson.edu/music/community/music-workshops/saxophone-workshop.php) is more than twenty years old. I've directed it since 2023. It's a week on campus for saxophonists entering grades 7 through 12."
-note: "Each year's theme is partly an excuse to try something new, to reframe what the saxophone ensemble can be."
+note: "Each year's theme is partly an excuse to rethink what a saxophone ensemble can be."
 years:
   - year: 2027
     teaser: true
