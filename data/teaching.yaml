@@ -18,28 +18,28 @@ what:
   items:
     - title: 'Applied saxophone'
       code: 'MUSA 101 to 313'
-      text: 'One private lesson a week, plus studio class on Tuesdays. We work on tone, articulation, scales and style across the full range of the horn. Each semester ends with a jury or a recital.'
+      text: 'Students receive one private lesson each week, and attend studio class on Tuesdays. We work on tone, articulation, scales and style across the full range of the horn. Each semester ends with a jury or a recital.'
     - title: 'Chamber music'
       code: 'MUSE 331'
-      text: 'Saxophone chamber groups get a weekly coaching and rehearse on their own. We work on blend, intonation, matching articulations, and group dynamics. Every group performs each semester.'
+      text: 'Saxophone chamber groups get a weekly coaching. We work on blend, intonation, matching articulations, and group dynamics. Every group performs each semester.'
     - title: 'Technology for Musicians'
       code: 'MUSC 259'
       text: 'A half-semester course on the tools working musicians use. Topics run from sound and signal flow to recording in Logic Pro, notation, video, photography, and portfolio websites.'
     - title: 'Jazz improvisation'
       code: 'MUSX 341'
-      text: 'One jazz standard each week. We work on chord-scale relationships, melodic embellishment and rhythm.'
+      text: 'Students learn one jazz standard each week. We work on chord-scale relationships, melodic embellishment and rhythm.'
 
-# Student performances. Never put student names here.
+# Student performances.
 # image is a file in assets/images/. youtube is the full link; a ?t= start time is kept.
 studio:
   title: 'In the studio'
   intro: 'Recent performances by students in my studio.'
   items:
-    - title: 'Senior recital'
+    - title: 'David Hinote''s Senior Recital'
       meta: 'Oct. 18, 2026 · Lee Chapel'
       text: 'Works by Bach, Husa, and Escaich. Special guests: The Castorea Saxophone Quartet'
       image: images/studio/senior-recital.jpg
-      image_alt: 'A saxophonist from the studio playing soprano at a senior recital'
+      image_alt: 'David Hinote, a member of the saxophone studio, playing soprano saxophone at his senior recital'
       youtube: 'https://www.youtube.com/live/3ZEtPoG8brs?t=592'
     - title: 'Pangea Quartet'
       meta: 'Chamber Music Gala · Nov. 15, 2026'
@@ -70,7 +70,7 @@ made:
       url: 'https://saxrep.com/curriculum/'
       text: 'Suggested études, repertoire and listening for each level of university student.'
     - title: 'Practice article'
-      text: "Adapting Chuan C. Chang's *Fundamentals of Piano Practice* for saxophone. In progress."
+      text: "Adapting Chuan C. Chang's *Fundamentals of Piano Practice* for saxophone. (In progress)"
 
 # Institutions only, never student names. logo is a file in assets/images/logos/.
 where:
