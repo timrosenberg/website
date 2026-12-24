@@ -3,7 +3,7 @@
 
 title: "This Is Mine"
 subtitle: ""
-summary: ""
+summary: "A manifesto."
 authors: [Tim]
 tags: []
 categories: []
