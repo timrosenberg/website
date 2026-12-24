@@ -351,8 +351,8 @@ h1.post-back { margin-top: 0; }
   .app { flex-direction: column; align-items: stretch; gap: 14px; }
   .app-text { display: contents; }
   .app-head { order: -1; }
-  /* align-self keeps Safari from stretching the image's height in the column. */
-  .app-shot { flex: none; align-self: flex-start; height: auto; min-height: 0; margin: 6px 0; }
+  /* The desktop flex sizes would set the height in a column, so reset them here. */
+  .app .app-shot { flex: none; align-self: flex-start; height: auto; margin: 6px 0; }
   .app--page .app-shot, .app--wide .app-shot { width: 100%; }
 }
 @media (max-width: 560px) {
