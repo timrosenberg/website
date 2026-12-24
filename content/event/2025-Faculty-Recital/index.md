@@ -4,7 +4,7 @@ location: Lee Chapel, Stetson University
 address:
   city: DeLand
   region: FL
-summary: "I performed Lili Boulanger's _Nocturne_, William Bolcom's _Lilith_, John Harbison's _San Antonio_, Girard Kratz's _Monster Studies_, David Biedenbender's _Images_, and Gabriel Fauré's _Après un rêve_."
+summary: "The Dreams & Nightmares program follows one night of sleep, complete with dreaming and awakening. Lili Boulanger's _Nocturne_ evokes the time after dusk, as night settles in. William Bolcom's _Lilith_, John Harbison's _San Antonio_ and Girard Kratz's _Monster Studies_ move through legends, memories and fears. David Biedenbender's _Images_ sinks into deep sleep, where dreams become pure emotion. Gabriel Fauré's _Après un rêve_ brings us back to the cool half-light of dawn."
 summary_on_page: false
 date: 2025-03-15T19:30:00-04:00
 record_label: Concert
