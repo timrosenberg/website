@@ -1,0 +1,21 @@
+# On the desk: a dated notebook of what you're working on, newest first.
+# Each entry: date (typed as you want it shown), label, context (the grey line), text (Markdown).
+# placeholder: true shows the entry in grey with a dashed edge, for lines still to write.
+entries:
+  - date: 'Dec. 21, 2026'
+    label: 'Practicing'
+    context: 'Recital, Feb. 20, 2027'
+    text: 'Rehearsals with Kristie Born start in January. The program mixes electro-acoustic pieces with works for saxophone and piano. <span class="muted">Stetson University, 7:30 PM.</span>'
+  - date: 'Dec. 21, 2026'
+    label: 'Building'
+    context: 'SaxRep'
+    text: 'A home for the repertoire, curriculum and reading I want my students to know about. Études and listening by level, with recordings linked to the works. [saxrep.com](https://saxrep.com/)'
+  - date: 'Dec. 21, 2026'
+    label: 'Planning'
+    context: 'Sax Camp, June 2027'
+    text: 'The 2027 workshop runs 21 to 26 June. <span class="todo">[A line on the theme, once you can share it.]</span> [More on the workshop](#workshop)'
+  - date: '[Date]'
+    label: 'Rabbit hole'
+    context: '[Month]'
+    placeholder: true
+    text: "[Something you're reading, listening to or chasing right now, in a sentence or two, with a link.]"

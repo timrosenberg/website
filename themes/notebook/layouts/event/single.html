@@ -1,0 +1,20 @@
+{{ define "main" }}
+<main id="content" class="wrap page">
+<article class="article">
+<header class="article-head">
+<a class="crumb" href="/event/">Events</a>
+<h1>{{ .Title }}</h1>
+<p class="article-date muted">{{ partial "apdate.html" (dict "date" .Date "day" true) }}{{ with .Params.location }} · {{ . }}{{ end }}{{ with .Params.address.city }}, {{ . }}{{ end }}{{ with .Params.address.region }}, {{ . }}{{ end }}</p>
+</header>
+{{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "1200x jpg q82" }}<figure class="article-image"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt=""></figure>{{ end }}
+<div class="prose">
+{{ with .Params.summary }}<p>{{ partial "md.html" . }}</p>{{ end }}
+{{ with .Params.abstract }}<p>{{ partial "md.html" . }}</p>{{ end }}
+{{ .Content }}
+</div>
+{{ with .Params.links }}<p class="links">{{ range . }}{{ if .url }}<a class="yt-btn" href="{{ .url }}">{{ .name | default "Link" }}</a> {{ end }}{{ end }}</p>{{ end }}
+{{ with .Params.url_video }}<p><a class="yt-btn" href="{{ . }}">Video</a></p>{{ end }}
+{{ with .Params.url_slides }}<p><a class="acc-link" href="{{ . }}">Slides</a></p>{{ end }}
+</article>
+</main>
+{{ end }}

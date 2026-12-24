@@ -1,0 +1,18 @@
+# Photo strip under the CV. Scrolls sideways. Images are files in assets/images/gallery/.
+# Captions never name students.
+photos:
+  - image: 01-sax-camp.jpg
+    alt: 'The 2023 Stetson Saxophone Workshop combined ensemble'
+    caption: 'The 2023 Stetson Saxophone Workshop combined ensemble. 77 saxophonists!'
+  - image: 03-hippocrene.jpg
+    alt: 'The Hippocrene Saxophone Quartet in 2023'
+    caption: 'The Hippocrene Saxophone Quartet in 2023. Left to right: Jeremy Williamson, George Weremchuck, Brian Smithers, Timothy Rosenberg.'
+  - image: 04-bcu-studio.jpg
+    alt: 'Members of the 2019 Bethune-Cookman Saxophone Studio'
+    caption: 'Members of the 2019 Bethune-Cookman Saxophone Studio.'
+  - image: 06-full-sail.jpg
+    alt: 'Recording soprano saxophone at Full Sail University'
+    caption: 'Laying down some soprano saxophone tracks in the recording studios at Full Sail University.'
+  - image: 09-royannais.jpg
+    alt: 'Damien Royannais giving Tim a lesson in 2004'
+    caption: 'French saxophonist Damien Royannais giving a lesson to Timothy Rosenberg at the 2004 Université Européenne de Saxophone in Gap, France. Note: Timothy does not use this particular technique to teach air support. The French are very friendly.'

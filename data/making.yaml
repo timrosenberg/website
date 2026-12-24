@@ -1,0 +1,44 @@
+# Making section. One entry per app. Images are files in assets/images/apps/.
+# shot_style: wide (a desktop screenshot), phone (an iPhone screenshot) or page (a web page).
+lead: "I build small software when I can't find the tool I need."
+apps:
+  - name: 'SaxRep'
+    url: 'https://saxrep.com/'
+    shot: saxrep-screen.jpg
+    shot_alt: 'The saxrep.com home page'
+    shot_style: page
+    subtitle: 'Repertoire and resources for saxophonists.'
+    text:
+      - 'A massive collection of saxophone repertoire, searchable and filterable for maximum discoverability. Built for students and teachers.'
+  - name: 'Rush Music'
+    icon: rush-icon.png
+    icon_alt: 'Rush Music app icon'
+    shot: rush-screen.jpg
+    shot_alt: 'Rush Music search screen on iPhone'
+    shot_style: phone
+    subtitle: 'A music app for finding the music you already have.'
+    text:
+      - "Rush Music is a lightweight front end to Apple's iOS Music app with a narrow focus on search. It is for people who love *their* music."
+      - 'Built for iPhone. Works with your Apple Music subscription.'
+    button: {label: 'View on the App Store', url: 'https://apps.apple.com/us/app/rush-music/id6753316566'}
+    more: {label: 'Why I built Rush Music', url: '/post/introducing-rush-music/'}
+  - name: 'Cadenza'
+    icon: cadenza-icon.png
+    icon_alt: 'Cadenza app icon'
+    icon_style: bleed
+    shot: cadenza-screen.jpg
+    shot_alt: "Cadenza's library view, showing a composer's recordings"
+    shot_style: wide
+    subtitle: 'A desktop [Navidrome](https://www.navidrome.org/) client for tightly-wound music collectors (me). A fork of [Hydrophone](https://github.com/thijsw/hydrophone).'
+    text:
+      - 'Still a work in progress.'
+  - name: 'Changer'
+    icon: changer-icon.png
+    icon_alt: 'Changer app icon'
+    icon_style: tile
+    shot: changer-screen.jpg
+    shot_alt: "Changer's Rotation screen on iPhone"
+    shot_style: phone
+    subtitle: 'An iOS, WatchOS, and CarPlay music app focused on whole albums.'
+    text:
+      - 'Mix in new albums with the old favorites. Save albums for later from Apple Music. Pin favorite playlists and create collections of albums. Search across the whole app. Built for the people who miss their old CD changer.'

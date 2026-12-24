@@ -1,0 +1,15 @@
+{{ with site.Data.gallery }}
+<section id="gallery" class="gallery" aria-label="Gallery">
+<div class="gal-strip">
+{{ range .photos }}{{ $p := . }}
+{{ with resources.Get (printf "images/gallery/%s" .image) }}
+{{ $img := .Resize "x720 jpg q80" }}
+<figure class="gal-fig">
+<img class="gal-img" src="{{ $img.RelPermalink }}" width="{{ div $img.Width 2 }}" height="360" loading="lazy" alt="{{ $p.alt }}">
+<figcaption>{{ partial "md.html" $p.caption }}</figcaption>
+</figure>
+{{ end }}
+{{ end }}
+</div>
+</section>
+{{ end }}

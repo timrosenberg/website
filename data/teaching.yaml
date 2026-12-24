@@ -1,0 +1,84 @@
+# Teaching section. Text fields take Markdown.
+lead: 'I teach the process I use myself. Part of that is preparing students to be frustrated, and showing them what to do next.'
+
+how:
+  title: 'How I teach'
+  items:
+    - title: 'A teacher is a helper.'
+      text: 'I never say "bad." I say "we need to work on this," and I don''t let up.'
+    - title: 'Students fix it themselves.'
+      text: 'A lesson worked when a student corrects something before I say a word.'
+    - title: "The composer's why."
+      text: 'We get into the details of a piece and the intention behind them. Curiosity comes before clean technique.'
+
+what:
+  title: 'What I teach'
+  items:
+    - title: 'Applied saxophone'
+      code: 'MUSA 101 to 313'
+      text: 'One private lesson a week, plus studio class on Tuesdays. We work on tone, articulation, scales and style across the full range of the horn. Each semester ends with a jury or a recital.'
+    - title: 'Chamber music'
+      code: 'MUSE 331'
+      text: 'Saxophone chamber groups get a weekly coaching and rehearse on their own. We work on blend, intonation, matching articulations, and group dynamics. Every group performs each semester.'
+    - title: 'Technology for Musicians'
+      code: 'MUSC 259'
+      text: 'A half-semester course on the tools working musicians use. Topics run from sound and signal flow to recording in Logic Pro, notation, video, photography, and portfolio websites.'
+    - title: 'Jazz improvisation'
+      code: 'MUSX 341'
+      text: 'One jazz standard each week. We work on chord-scale relationships, melodic embellishment and rhythm.'
+
+# Student performances. Never put student names here.
+# image is a file in assets/images/. youtube is the full link; a ?t= start time is kept.
+studio:
+  title: 'In the studio'
+  intro: 'Recent performances by students in my studio.'
+  items:
+    - title: 'Senior recital'
+      meta: 'Oct. 18, 2026 · Lee Chapel'
+      text: 'Works by Bach, Husa, and Escaich. Special guests: The Castorea Saxophone Quartet'
+      image: images/studio/senior-recital.jpg
+      image_alt: 'A saxophonist from the studio playing soprano at a senior recital'
+      youtube: 'https://www.youtube.com/live/3ZEtPoG8brs?t=592'
+    - title: 'Pangea Quartet'
+      meta: 'Chamber Music Gala · Nov. 15, 2026'
+      text: 'J. S. Bach, *Prelude and Fugue No. V* from *The Well-Tempered Clavier*, Book 2'
+      image: images/studio/pangea.jpg
+      image_alt: 'Pangea Quartet performing in Lee Chapel'
+      youtube: 'https://www.youtube.com/live/vaPu8RK5MYw?t=1415'
+    - title: 'Castorea Quartet'
+      meta: 'Chamber Music Gala · Nov. 15, 2026'
+      text: 'Chris Evan Hass, *Volcanic Ash*'
+      image: images/studio/castorea.jpg
+      image_alt: 'Castorea Quartet performing in Lee Chapel'
+      youtube: 'https://www.youtube.com/live/vaPu8RK5MYw?t=3760'
+    - title: '*7 Day Total* for double saxophone quartet'
+      meta: 'Nov. 1, 2026 · Lee Chapel'
+      text: "Scored for eight saxophones and [a week's worth of their collected plastic waste](https://www.jenniwatson.com/shop/7-day-total)."
+      image: images/studio/7-day-total.jpg
+      image_alt: 'The studio saxophone octet performing in Lee Chapel'
+      youtube: 'https://www.youtube.com/live/tFWauD5j8mc?t=5288'
+
+made:
+  title: 'Made for students'
+  items:
+    - title: 'Scale Series'
+      url: 'https://saxrep.com/resources/the-scale-series/'
+      text: 'Scales and arpeggios in every key. The gateway to fluid technique in all registers.'
+    - title: 'SaxRep curriculum'
+      url: 'https://saxrep.com/curriculum/'
+      text: 'Suggested études, repertoire and listening for each level of university student.'
+    - title: 'Practice article'
+      text: "Adapting Chuan C. Chang's *Fundamentals of Piano Practice* for saxophone. In progress."
+
+# Institutions only, never student names. logo is a file in assets/images/logos/.
+where:
+  title: 'Where students go'
+  intro: 'Former students teach, perform in military bands and study in graduate programs.'
+  items:
+    - {name: 'United States Marine Band', logo: marine-band.png, alt: 'United States Marine Band logo'}
+    - {name: 'Michigan State University', logo: msu.png, alt: 'Michigan State University Spartan helmet logo'}
+    - {name: 'Stephen F. Austin State University', logo: sfa.png, alt: 'Stephen F. Austin State University Lumberjacks logo'}
+    - {name: 'Florida Atlantic University', logo: fau.png, alt: 'Florida Atlantic University Owls logo'}
+    - {name: 'University of Arkansas at Monticello', logo: uam.png, alt: 'University of Arkansas at Monticello logo'}
+    - {name: 'Orange County Public Schools', logo: ocps.png, alt: 'Orange County Public Schools logo'}
+    - {name: 'Polk County Public Schools', logo: polk.png, alt: 'Polk County Public Schools logo'}

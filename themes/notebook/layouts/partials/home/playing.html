@@ -1,0 +1,24 @@
+{{ with site.Data.playing }}
+<section id="playing" class="sec" aria-labelledby="playing-h">
+{{ partial "home/section-open.html" (dict "id" "playing" "title" "Playing") }}
+<div class="sec-body">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+<div class="perf-grid">
+{{ range (where site.RegularPages "Section" "project").ByDate.Reverse }}
+{{ $url := .Params.youtube | default (index (.Params.links | default (slice (dict "url" .RelPermalink))) 0).url }}
+<div class="perf">
+<a class="perf-cover" href="{{ $url }}" data-video="{{ $url }}" aria-label="Play {{ .Params.card_title | default .Title | markdownify | plainify }}">
+{{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "800x jpg q82" }}<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="Cover for {{ $.Params.card_title | default $.Title | markdownify | plainify }}">{{ end }}
+</a>
+<span class="perf-title">{{ partial "md.html" (.Params.card_title | default .Title) }}{{ with .Params.card_note }} <span class="muted">{{ . }}</span>{{ end }}</span>
+<a class="yt-btn" href="{{ $url }}" data-video="{{ $url }}">{{ partial "play-icon.html" }}<span>Play on YouTube</span></a>
+</div>
+{{ end }}
+</div>
+<div class="grid grid-260 lists">
+{{ with .coming_up }}<div><h3>{{ .title }}</h3>{{ range $i, $e := .items }}{{ if $i }}<br>{{ end }}{{ partial "md.html" $e }}{{ end }}</div>{{ end }}
+{{ with .recordings }}<div><h3>{{ .title }}</h3>{{ range $i, $e := .items }}{{ if $i }}<br>{{ end }}<a class="acc-link" href="{{ .url }}"><i>{{ .title }}</i></a>, {{ .note }}{{ end }}</div>{{ end }}
+</div>
+</div>
+</section>
+{{ end }}

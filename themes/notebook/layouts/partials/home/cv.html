@@ -1,0 +1,11 @@
+{{ with site.Data.cv }}
+<section id="cv" class="sec cv" aria-labelledby="cv-h">
+<h2 id="cv-h" class="sec-head cv-h">CV</h2>
+<div class="sec-body cv-body">
+<h3>Experience</h3>
+{{ range .experience }}{{ partial "home/cv-row.html" . }}{{ end }}
+<h3 class="cv-gap">Education</h3>
+{{ range .education }}{{ partial "home/cv-row.html" . }}{{ end }}
+</div>
+</section>
+{{ end }}

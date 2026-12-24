@@ -1,0 +1,28 @@
+{{ with site.Data.making }}
+<section id="making" class="sec" aria-labelledby="making-h">
+{{ partial "home/section-open.html" (dict "id" "making" "title" "Making") }}
+<div class="sec-body">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+{{ range .apps }}{{ $a := . }}
+<div class="app app--{{ .shot_style | default "page" }}">
+{{ with resources.Get (printf "images/apps/%s" .shot) }}{{ $w := cond (eq $a.shot_style "phone") 400 840 }}{{ $img := .Resize (printf "%dx jpg q82" $w) }}<img class="app-shot" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="{{ $a.shot_alt }}">{{ end }}
+<div class="app-text">
+{{ if .icon }}
+<div class="app-name">{{ with resources.Get (printf "images/apps/%s" .icon) }}{{ $i := . }}{{ if gt .Width 160 }}{{ $i = .Resize "160x png" }}{{ end }}<img class="app-icon{{ with $a.icon_style }} app-icon--{{ . }}{{ end }}" src="{{ $i.RelPermalink }}" width="64" height="64" alt="{{ $a.icon_alt }}">{{ end }}<span>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span></div>
+{{ else }}
+<a class="app-title-link" href="{{ .url }}">{{ .name }}</a>
+{{ end }}
+<p class="app-sub">{{ partial "md.html" .subtitle }}</p>
+{{ range .text }}<p class="note">{{ partial "md.html" . }}</p>{{ end }}
+{{ if or .button .more }}
+<div class="app-actions">
+{{ with .button }}<a class="btn" href="{{ .url }}">{{ .label }}</a>{{ end }}
+{{ with .more }}<a class="acc-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</div>
+{{ end }}
+</div>
+</div>
+{{ end }}
+</div>
+</section>
+{{ end }}

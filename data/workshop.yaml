@@ -1,0 +1,33 @@
+# Workshop section. One card per year, newest first.
+# shirt is a file in assets/images/shirts/. bg is the colour behind the shirt image.
+# teaser: true draws the animated question mark instead of a shirt.
+lead: "The [Stetson Saxophone Workshop](https://www.stetson.edu/music/community/music-workshops/saxophone-workshop.php) is more than twenty years old. I've directed it since 2023. It's a week on campus for saxophonists entering grades 7 through 12."
+note: "Each year's theme is partly an excuse to try something new, to reframe what the saxophone ensemble can be."
+years:
+  - year: 2027
+    teaser: true
+    text: 'June 21 to 26 · <span class="todo">[Theme]</span>'
+  - year: 2026
+    shirt: 2026-saxophones-in-space.jpg
+    bg: '#203042'
+    text: '*Saxophones in Space*'
+  - year: 2025
+    shirt: 2025-movie-musicals.jpg
+    bg: '#000000'
+    text: '*The Magic of Movie Musicals*'
+    link: '/post/stetson-saxophone-workshop-2025/'
+    link_note: 'the recap'
+  - year: 2024
+    shirt: 2024-the-olympics.jpg
+    bg: '#FFFFFF'
+    border: true
+    text: '*The Olympics*'
+  - year: 2023
+    shirt: 2023-classic-video-games.jpg
+    bg: '#C8C8C6'
+    text: '*Classic Video Games*'
+  - year: 2022
+    shirt: 2022-saxophone-things.jpg
+    bg: '#000000'
+    fit: contain
+    text: '*Saxophone Things*'

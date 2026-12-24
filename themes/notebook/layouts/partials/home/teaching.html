@@ -1,0 +1,67 @@
+{{ with site.Data.teaching }}
+<section id="teaching" class="sec" aria-labelledby="teaching-h">
+{{ partial "home/section-open.html" (dict "id" "teaching" "title" "Teaching") }}
+<div class="sec-body sec-body--wide">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+
+{{ with .how }}
+<div class="block">
+<h3>{{ .title }}</h3>
+<div class="grid grid-260">
+{{ range .items }}<div class="cell"><b>{{ partial "md.html" .title }}</b><br><span class="soft">{{ partial "md.html" .text }}</span></div>
+{{ end }}</div>
+</div>
+{{ end }}
+
+{{ with .what }}
+<div class="block">
+<h3>{{ .title }}</h3>
+<div class="grid grid-300 small">
+{{ range .items }}<div class="cell"><b>{{ .title }}</b> <span class="muted">{{ .code }}</span><br><span class="soft">{{ partial "md.html" .text }}</span></div>
+{{ end }}</div>
+</div>
+{{ end }}
+
+{{ with .studio }}
+<div class="block">
+<h3>{{ .title }}</h3>
+{{ with .intro }}<p class="intro">{{ partial "md.html" . }}</p>{{ end }}
+<div class="grid grid-300 studio">
+{{ range .items }}{{ $it := . }}
+{{ $title := .title | markdownify | plainify }}
+<div class="cell">
+<a class="video-thumb" href="{{ .youtube }}" data-video="{{ .youtube }}" aria-label="Play the video: {{ $title }}">
+{{ with resources.Get .image }}{{ $i := .Fill "800x450 jpg q80" }}<img src="{{ $i.RelPermalink }}" width="800" height="450" loading="lazy" alt="{{ $it.image_alt }}">{{ end }}
+<svg class="thumb-play" width="72" height="50" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" rx="5" fill="#FFFFFF"></rect><path d="M10.5 5v8l7-4z" fill="#1A1A1A"></path></svg>
+</a>
+<b>{{ partial "md.html" .title }}</b><br>
+<span class="muted">{{ .meta }}</span><br>
+<span class="soft">{{ partial "md.html" .text }}</span><br>
+<a class="yt-btn" href="{{ .youtube }}" data-video="{{ .youtube }}">{{ partial "play-icon.html" }}<span>Play on YouTube</span></a>
+</div>
+{{ end }}
+</div>
+</div>
+{{ end }}
+
+{{ with .made }}
+<div class="block">
+<h3>{{ .title }}</h3>
+<div class="grid grid-260">
+{{ range .items }}<div class="cell">{{ if .url }}<a class="cell-link" href="{{ .url }}">{{ .title }}</a>{{ else }}<b>{{ .title }}</b>{{ end }}<br><span class="soft">{{ partial "md.html" .text }}</span></div>
+{{ end }}</div>
+</div>
+{{ end }}
+
+{{ with .where }}
+<div class="block">
+<h3>{{ .title }}</h3>
+{{ with .intro }}<p class="intro">{{ partial "md.html" . }}</p>{{ end }}
+<div class="logos">
+{{ range .items }}{{ $it := . }}<div class="logo"><div class="logo-box">{{ with resources.Get (printf "images/logos/%s" .logo) }}{{ $i := . }}{{ if gt .Width 300 }}{{ $i = .Resize "300x png" }}{{ end }}<img src="{{ $i.RelPermalink }}" loading="lazy" alt="{{ $it.alt }}">{{ end }}</div><span>{{ .name }}</span></div>
+{{ end }}</div>
+</div>
+{{ end }}
+</div>
+</section>
+{{ end }}
