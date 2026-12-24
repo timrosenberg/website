@@ -8,7 +8,7 @@
 </header>
 {{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "1200x jpg q82" }}<figure class="article-image"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt=""></figure>{{ end }}
 <div class="prose">
-{{ with .Params.summary }}<p>{{ partial "md.html" . }}</p>{{ end }}
+{{ if ne .Params.summary_on_page false }}{{ with .Params.summary }}<p>{{ partial "md.html" . }}</p>{{ end }}{{ end }}
 {{ with .Params.abstract }}<p>{{ partial "md.html" . }}</p>{{ end }}
 {{ .Content }}
 </div>
