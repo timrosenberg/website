@@ -39,4 +39,4 @@ I also removed anything that slows you down. There are no playlists. There are n
 
 Rush Music is a lightweight front end to the Music app with a narrow focus on search. It is for people who love _their_ music. It improved my own listening by making it simpler. I hope it does the same for you.
 
-_Built for iPhone. Works with your Apple Music subscription. If you try it, I would love to hear what you think._
+_Built for iPhone. Works with your Apple Music subscription. If you try it, I would love to [hear what you think](/contact/)._
