@@ -33,7 +33,7 @@ apps:
     shot_style: wide
     subtitle: 'A desktop [Navidrome](https://www.navidrome.org/) client for tightly-wound music collectors (me). A fork of [Hydrophone](https://github.com/thijsw/hydrophone).'
     text:
-      - 'Still a work in progress.'
+      - 'A work in progress.'
   - name: 'Changer'
     icon: changer-icon.png
     icon_alt: 'Changer app icon'
