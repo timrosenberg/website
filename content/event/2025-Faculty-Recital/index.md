@@ -20,7 +20,7 @@ featured_alt: "Tim Rosenberg and pianist performing in Lee Chapel"
 - David Biedenbender, _Images_
 - Gabriel Fauré, _Après un rêve_
 
-[Watch the recital on YouTube](https://www.youtube.com/live/-XQs3XuSTfE)
+{{< video-button url="https://www.youtube.com/live/-XQs3XuSTfE" >}}Watch the recital on YouTube{{< /video-button >}}
 
 ## Dreams & Nightmares: A Recital
 

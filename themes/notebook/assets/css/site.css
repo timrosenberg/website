@@ -382,3 +382,5 @@ h1.post-back { margin-top: 0; }
 }
 .cv-more { margin: 32px 0 0; }
 .cv-more a { color: var(--accent); }
+.prose .yt-btn { text-decoration: none; }
+.prose .yt-btn:hover { color: var(--bg); }

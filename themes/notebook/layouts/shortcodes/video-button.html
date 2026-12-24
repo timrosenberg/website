@@ -1,0 +1,2 @@
+{{- /* A YouTube link styled as the site's video button. Usage: {{< video-button url="https://..." >}}Watch the recital on YouTube{{< /video-button >}} */ -}}
+<p><a class="yt-btn" href="{{ .Get "url" }}">{{ partial "play-icon.html" }}<span>{{ .Inner | default "Watch on YouTube" }}</span></a></p>
