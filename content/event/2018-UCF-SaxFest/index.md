@@ -10,7 +10,7 @@ address:
   region: FL
   postcode:
   country:
-summary: I performed _String Quartet in E-flat_ Major by Felix Mendelssohn with the Hippocrene Saxophone Quartet
+summary: I performed _String Quartet in E-flat Major_ by Felix Mendelssohn with the Hippocrene Saxophone Quartet
 abstract:
 share: false
 date: 2018-04-07T10:00:57-04:00
@@ -20,4 +20,4 @@ publishDate: 2023-06-04T14:11:01-04:00
 tags: [Conferences]
 ---
 ## Works Performed
-- _String Quartet in E-flat_ Major by Felix Mendelssohn with the Hippocrene Saxophone Quartet
+- _String Quartet in E-flat Major_ by Felix Mendelssohn with the Hippocrene Saxophone Quartet

@@ -1,5 +1,6 @@
 ---
-title: "Glazunov Concerto with Chamber Orchestra"
+title: "Glazunov _Concerto_ with Chamber Orchestra"
+slug: glazunov-concerto-with-chamber-orchestra
 location: Lee Chapel, Stetson University
 address:
   city: DeLand
