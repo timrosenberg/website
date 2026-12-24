@@ -10,6 +10,8 @@ apps:
     subtitle: 'Repertoire and resources for saxophonists.'
     text:
       - 'A massive collection of saxophone repertoire, searchable and filterable for maximum discoverability. Built for students and teachers.'
+    # Links to the post with introduces: saxrep in its front matter, once that post is published.
+    more: {post: 'saxrep'}
   - name: 'Rush Music'
     icon: rush-icon.png
     icon_alt: 'Rush Music app icon'

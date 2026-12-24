@@ -14,10 +14,13 @@
 {{ end }}
 <p class="app-sub">{{ partial "md.html" .subtitle }}</p>
 {{ range .text }}<p class="note">{{ partial "md.html" . }}</p>{{ end }}
-{{ if or .button .more }}
+{{/* more.post: link to the post whose front matter has introduces: <value>, only once that post is in the build. */}}
+{{ $more := "" }}{{ $moreLabel := "" }}
+{{ with .more }}{{ if .url }}{{ $more = .url }}{{ $moreLabel = .label }}{{ else if .post }}{{ range first 1 (where (where site.RegularPages "Section" "post") "Params.introduces" $a.more.post) }}{{ $more = .RelPermalink }}{{ $moreLabel = $a.more.label | default .Title }}{{ end }}{{ end }}{{ end }}
+{{ if or .button $more }}
 <div class="app-actions">
 {{ with .button }}{{ $badge := "" }}{{ if eq .badge "app-store" }}{{ $badge = resources.Get "images/app-store-badge.svg" }}{{ end }}{{ if $badge }}<a class="app-store-badge" href="{{ .url }}"><img src="{{ $badge.RelPermalink }}" width="144" height="48" alt="Download on the App Store"></a>{{ else }}<a class="btn" href="{{ .url }}">{{ .label }}</a>{{ end }}{{ end }}
-{{ with .more }}<a class="acc-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+{{ with $more }}<a class="acc-link" href="{{ . }}">{{ $moreLabel }}</a>{{ end }}
 </div>
 {{ end }}
 </div>
