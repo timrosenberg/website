@@ -23,3 +23,9 @@ DARK .btn:hover { background: #1B5E45; }
 DARK .lb-close { color: #1A1A1A; }
 DARK img { filter: brightness(0.94); }
 DARK .logo-box img, DARK .cv-row img, DARK .app-icon { filter: none; }
+/* SaxRep band: SaxRep's own dark mode (saxobrain static/css/site.css). Its header stays slate #252a32; the search field turns dark. */
+DARK .sr-form { background: #1a1e26; box-shadow: inset 0 0 0 1px #2b313c; }
+DARK .sr-form:focus-within { box-shadow: inset 0 0 0 1px #2b313c, 0 0 0 2px #e0bf61; }
+DARK .sr-form input { color: #e7eaf0; }
+DARK .sr-form input::placeholder { color: #9aa3b2; }
+DARK .sr-form svg { stroke: #9aa3b2; }
