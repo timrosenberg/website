@@ -5,7 +5,7 @@ location: The Ohio State University
 address:
   city: Columbus
   region: OH
-summary: "Works for unaccompanied alto saxophone: Nancy Van de Vate's _A Quiet Piece_ (2009), Randall Snyder's _Variations_ (1972/2013), and Robert Morris's _Hamiltonian Cycle: Saxophone_ (1979)."
+summary: "This program brings together three American Modernist works for unaccompanied alto saxophone. Nancy Van de Vate's _A Quiet Piece_ (2009) is quiet in name only, with a mournful intensity beneath its restrained surface. Randall Snyder's _Variations_ (1972/2013) blends serial technique with traces of jazz vocabulary. Robert Morris's _Hamiltonian Cycle: Saxophone_ (1979) takes its shape from a path around a dodecahedron. Its design is rigorous, yet its energy remains playful and unpredictable."
 summary_on_page: false
 date: 2026-03-15T09:00:00-04:00
 record_label: Conference
