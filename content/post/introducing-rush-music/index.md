@@ -4,6 +4,11 @@ date: 2025-10-03
 draft: false
 description: "A music app for finding the music you already have."
 tags: ["music", "app", "project"]
+# Show the featured image as an app icon, with an App Store button under it.
+app:
+  name: "Rush Music"
+  icon: true
+  store: "https://apps.apple.com/us/app/rush-music/id6753316566"
 ---
 
 I have spent decades carefully curating my music library. It is one of my most treasured things. The library began as stacks of CDs—long gone now—but my habits never shifted to a world where music is rented for the short term. If you know me, you can guess the result: my library is… _diverse_. It includes some truly weird recordings you will never find on a streaming service.
