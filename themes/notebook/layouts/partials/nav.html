@@ -1,5 +1,5 @@
 <div class="greenbar{{ if not .IsHome }} greenbar--slim{{ end }}">
-<nav class="gn wrap" aria-label="Main">
+<nav class="gn" aria-label="Main">
 <a class="gn-name" href="{{ if .IsHome }}#top{{ else }}/{{ end }}">{{ site.Title }}</a>
 <div class="gn-links">
 {{ range site.Menus.main }}<a href="{{ if $.IsHome }}{{ strings.TrimPrefix "/" .URL }}{{ else }}{{ .URL }}{{ end }}">{{ .Name }}</a>
