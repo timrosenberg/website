@@ -1,6 +1,6 @@
 # Making section. One entry per app. Images are files in assets/images/apps/.
 # shot_style: wide (a desktop screenshot), phone (an iPhone screenshot) or page (a web page).
-lead: "I build small software when I can't find the tool I need."
+lead: "I build small software to make my life easier. Sometimes I share it too."
 apps:
   - name: 'SaxRep'
     url: 'https://saxrep.com/'
