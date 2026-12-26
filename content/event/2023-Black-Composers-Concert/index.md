@@ -17,7 +17,7 @@ Samuel Coleridge-Taylor, _Romance_, Op. 39, arr. Christopher Creviston
 
 Kristie Born, piano
 
-{{< video-button url="https://www.youtube.com/live/za35RX7QuHI" >}}Watch the concert on YouTube{{< /video-button >}}
+{{< video-button url="https://www.youtube.com/live/za35RX7QuHI?t=2909" >}}Watch the concert on YouTube{{< /video-button >}}
 
 ### About the piece
 
