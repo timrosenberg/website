@@ -13,9 +13,11 @@
 {{ $kind := "Concert" }}
 {{ if in (.Params.tags | default slice) "Conferences" }}{{ $kind = "Conference" }}{{ else if in .Title "Workshop" }}{{ $kind = "Workshop" }}{{ end }}
 {{ with .Params.record_label }}{{ $kind = . }}{{ end }}
-{{ $where := .Params.location }}
-{{ with .Params.address.city }}{{ $where = printf "%s, %s" $where . }}{{ end }}
-{{ with .Params.address.region }}{{ $where = printf "%s, %s" $where . }}{{ end }}
+{{ $parts := slice }}
+{{ with .Params.location }}{{ $parts = $parts | append . }}{{ end }}
+{{ with .Params.address.city }}{{ $parts = $parts | append . }}{{ end }}
+{{ with .Params.address.region }}{{ $parts = $parts | append . }}{{ end }}
+{{ $where := delimit $parts ", " }}
 <li class="rec">{{ if .RelPermalink }}<a href="{{ .RelPermalink }}">{{ else }}<div class="rec-row">{{ end }}
 <time class="rec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ index (slice "Jan." "Feb." "March" "April" "May" "June" "July" "Aug." "Sept." "Oct." "Nov." "Dec.") (sub .Date.Month 1) }} {{ .Date.Day }}</time>
 <span class="rec-main">
