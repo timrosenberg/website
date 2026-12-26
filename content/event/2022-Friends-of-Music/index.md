@@ -5,6 +5,7 @@ address:
   city: DeLand
   region: FL
 summary: "I performed Giacinto Scelsi's _Tre Pezzi_."
+video: https://www.youtube.com/live/Q-h08Vyseow?t=3126
 date: 2022-08-19T19:30:00-04:00
 record_label: Concert
 # A line on the Record page only. No page of its own.
