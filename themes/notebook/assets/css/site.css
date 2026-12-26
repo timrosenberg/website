@@ -248,6 +248,7 @@ h2 { font-family: var(--display); }
 .article-date { margin: 0; font-family: var(--lead); font-size: 18px; }
 .article-image { display: block; margin: 0 0 32px; }
 .article-image img { display: block; width: 100%; height: auto; }
+.article-image--small img { width: auto; max-width: 220px; }
 .article-image figcaption { margin-top: 8px; font-size: 16px; color: var(--muted); }
 .prose { font-size: 20px; line-height: 1.65; font-weight: 300; }
 .prose p, .prose ul, .prose ol, .prose blockquote { margin: 0 0 1.1em; }
