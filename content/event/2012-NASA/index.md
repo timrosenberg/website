@@ -1,5 +1,6 @@
 ---
 title: "North American Saxophone Alliance Biennial Conference"
+slug: north-american-saxophone-alliance-biennial-conference-2012
 event: North American Saxophone Alliance Biennial Conference
 event_url: 
 location: Arizona State University

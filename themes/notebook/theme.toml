@@ -1,0 +1,3 @@
+name = "notebook"
+description = "A small custom theme for timothyrosenberg.com. Plain HTML and CSS, one tiny script for the video player. No tracking."
+min_version = "0.111.0"

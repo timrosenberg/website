@@ -2,6 +2,7 @@
 # Documentation: https://wowchemy.com/docs/managing-content/
 
 title: "North American Saxophone Alliance Biennial Conference"
+slug: north-american-saxophone-alliance-biennial-conference-2023
 event: North American Saxophone Alliance Biennial Conference
 event_url: http://saxophonealliance.org
 location: The University of Southern Mississippi

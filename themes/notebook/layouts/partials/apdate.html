@@ -1,0 +1,5 @@
+{{- /* AP-style date. Pass dict "date" (time) and "day" (bool). Example: Feb. 20, 2027 or Sept. 2023 */ -}}
+{{- $months := slice "Jan." "Feb." "March" "April" "May" "June" "July" "Aug." "Sept." "Oct." "Nov." "Dec." -}}
+{{- $d := .date -}}
+{{- $m := index $months (sub (int ($d.Format "1")) 1) -}}
+{{- if .day -}}{{ $m }} {{ $d.Format "2, 2006" }}{{- else -}}{{ $m }} {{ $d.Format "2006" }}{{- end -}}

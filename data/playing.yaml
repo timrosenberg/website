@@ -1,0 +1,20 @@
+# Playing section. The performance cards come from the folders in content/project/
+# (newest first). In each folder, index.md sets card_title, card_note and youtube,
+# and featured.png is the cover.
+lead: 'I specialize in classical, avant-garde, jazz, and commercial music. I frequently perform with several ensembles, including the Hippocrene Saxophone Quartet, the Orlando Symphony Orchestra, and the Brevard Symphony Orchestra.'
+
+coming_up:
+  title: 'Coming up'
+  items:
+    - 'Feb. 2027 · NASA Region VI Conference'
+    - 'Feb. 20, 2027 · Faculty recital, Stetson'
+    - 'June 2027 · Workshop faculty recital'
+    - 'Spring 2028 · NASA Biennial Conference'
+  more: {label: 'See the full record', url: '/record/'}
+
+recordings:
+  title: 'Recordings'
+  items:
+    - {title: 'Pegasus I', url: 'https://album.link/pegasus-I', note: 'Hippocrene Saxophone Quartet, 2023'}
+    - {title: 'Intersecciones', url: 'https://album.link/knwpqqthzm3kc', note: 'Ashes Records, 2019'}
+    - {title: 'Times & Spaces', url: 'https://album.link/35qb4bfv3frhp', note: 'Blue Griffin Records, 2010'}

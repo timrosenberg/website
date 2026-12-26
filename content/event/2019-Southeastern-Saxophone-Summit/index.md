@@ -2,6 +2,7 @@
 # Documentation: https://wowchemy.com/docs/managing-content/
 
 title: "Southeastern Saxophone Summit"
+slug: southeastern-saxophone-summit-2019
 event: Southeastern Saxophone Summit
 event_url: https://arts.ufl.edu/in-the-loop/events/southeastern-saxophone-summit-1336/
 location: The University of Florida

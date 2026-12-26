@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ $url := .Params.youtube | default (index (.Params.links | default (slice (dict "url" ""))) 0).url }}
+<main id="content" class="wrap page">
+<article class="article">
+<header class="article-head">
+<a class="crumb" href="/#playing">Playing</a>
+<h1>{{ .Title }}</h1>
+<p class="article-date muted">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</p>
+</header>
+{{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "1200x jpg q82" }}
+<a class="perf-cover article-image" href="{{ $url }}" data-video="{{ $url }}" aria-label="Play this performance"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Cover for {{ $.Title }}"></a>
+{{ end }}
+<div class="prose">
+{{ with .Summary }}<p>{{ . }}</p>{{ end }}
+{{ .Content }}
+</div>
+{{ with $url }}<p><a class="yt-btn" href="{{ . }}" data-video="{{ . }}">{{ partial "play-icon.html" }}<span>Play on YouTube</span></a></p>{{ end }}
+</article>
+</main>
+{{ end }}

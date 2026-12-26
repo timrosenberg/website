@@ -1,0 +1,35 @@
+<meta charset="utf-8">
+<script>if (/[?&]dark\b/.test(location.search)) document.documentElement.dataset.theme = "dark";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := cond .IsHome site.Title (printf "%s · %s" (.Title | markdownify | plainify) site.Title) }}
+<title>{{ $title }}</title>
+{{ $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 200 }}
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ site.Params.author }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ cond .IsHome site.Title (.Title | markdownify | plainify) }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{/* Share image: the page's featured image, or the home page photo cropped to 1200x630. */}}
+{{ $og := "" }}
+{{ with .Resources.GetMatch "featured.*" }}{{ $og = .Fit "1200x1200 jpg q80" }}{{ else }}{{ with resources.Get "images/tim-hall-white.jpg" }}{{ $og = .Fill "1200x630 jpg q80 Top" }}{{ end }}{{ end }}
+{{ with $og }}<meta property="og:image" content="{{ .Permalink }}">
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+<meta name="twitter:card" content="summary_large_image">{{ end }}
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1B5E45" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B2C20" media="(prefers-color-scheme: dark)">
+{{ range .AlternativeOutputFormats }}{{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}{{ end }}
+{{ $fonts := resources.Get "css/fonts.css" }}
+{{ $site := resources.Get "css/site.css" }}
+{{ $dark := (resources.Get "css/dark.css").Content }}
+{{ $darkMedia := printf "@media (prefers-color-scheme: dark) {\n%s\n}\n" (replace $dark "DARK" ":root:not([data-theme=\"light\"])") | resources.FromString "css/dark-media.css" }}
+{{ $darkForced := replace $dark "DARK" ":root[data-theme=\"dark\"]" | resources.FromString "css/dark-forced.css" }}
+{{ $css := slice $fonts $site $darkMedia $darkForced | resources.Concat "css/bundle.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<link rel="preload" href="/fonts/petrona-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/lora-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">

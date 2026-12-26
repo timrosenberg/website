@@ -1,0 +1,16 @@
+{{ with site.Data.writing }}
+<section id="writing" class="sec sec--last" aria-labelledby="writing-h">
+{{ partial "home/section-open.html" (dict "id" "writing" "title" "Writing") }}
+<div class="sec-body">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+<div class="post-list">
+{{ $posts := slice }}
+{{ with .posts }}{{ range . }}{{ with site.GetPage (printf "/post/%s" .) }}{{ $posts = $posts | append . }}{{ end }}{{ end }}{{ else }}{{ $posts = first (.count | default 4) (where site.RegularPages "Section" "post").ByDate.Reverse }}{{ end }}
+{{ range $posts }}
+<a href="{{ .RelPermalink }}"><span>{{ .Title }}</span><span class="muted">{{ partial "apdate.html" (dict "date" .Date) }}</span></a>
+{{ end }}
+</div>
+<a class="acc-link" href="/post/">All posts</a>
+</div>
+</section>
+{{ end }}

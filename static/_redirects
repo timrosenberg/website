@@ -1,0 +1,13 @@
+# An archived page from the old site, sent to the home page.
+/zarchived-content/*  /   301
+/zarchived-content    /   301
+
+# The old events list is now the record page.
+/event       /record/   301
+/event/      /record/   301
+# These old event addresses were shared by several years' pages. Each year now has its own page.
+/event/north-american-saxophone-alliance-biennial-conference/          /record/   301
+/event/north-american-saxophone-alliance-region-6-conference/          /record/   301
+/event/international-saxophone-symposium-hosted-by-the-u.s.-navy-band/ /record/   301
+/event/southeastern-saxophone-summit/                                  /record/   301
+/event/university-of-central-florida-saxfest/                          /record/   301

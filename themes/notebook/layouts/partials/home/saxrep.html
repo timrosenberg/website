@@ -1,0 +1,15 @@
+{{ with site.Data.saxrep }}
+<section id="saxrep" class="saxrep" aria-label="SaxRep">
+<div class="sr-row wrap">
+<a class="sr-mark" href="{{ .url }}">Sax<span>Rep</span></a>
+<div class="sr-text">
+<span class="sr-title">{{ .title }}</span>
+<span class="sr-tag">{{ .tagline }}</span>
+</div>
+<form action="{{ .url }}" method="get" role="search" class="sr-form">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1b2029" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<input type="search" name="q" placeholder="{{ .search_placeholder }}" aria-label="Search SaxRep">
+</form>
+</div>
+</section>
+{{ end }}
