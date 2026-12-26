@@ -21,7 +21,7 @@ Ida Gotkovsky (b. 1933), _Incandescence_
 
 Kristie Born, piano
 
-{{< video-button url="https://www.youtube.com/watch?v=OrozVaHJAes&t=1434" >}}Watch the performance on YouTube{{< /video-button >}}
+{{< video-button url="https://www.youtube.com/watch?v=OrozVaHJAes&t=1490" >}}Watch the performance on YouTube{{< /video-button >}}
 
 ### About the composer
 
