@@ -1,5 +1,6 @@
 # Writing section.
 lead: "Notes on what I'm reading, making and doing. Mostly for me, but you're invited to look on."
+home_lead: "Notes on what I'm reading, making and doing."
 # The posts to list, by folder name in content/post/, in the order shown.
 # Delete this list to show the newest posts instead (count sets how many).
 posts:
