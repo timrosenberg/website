@@ -1,75 +1,71 @@
-# Configuration of Hugo
-# Guide: https://wowchemy.com/docs/getting-started/
-# Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
-# This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
+# Site settings for timothyrosenberg.com
+# Theme: themes/notebook (a small custom theme, no JavaScript framework).
+# Homepage wording lives in data/*.yaml and content/_index.md.
 
-title: 'Timothy Rosenberg' # Website name
-baseURL: 'https://timothyrosenberg.com/' # Website URL
-
-############################
-## LANGUAGE
-############################
-
+title: 'Timothy Rosenberg'
+baseURL: 'https://timothyrosenberg.com/'
+theme: notebook
+languageCode: en-us
 defaultContentLanguage: en
-hasCJKLanguage: false
-defaultContentLanguageInSubdir: false
-removePathAccents: true
 
-############################
-## MODULES
-############################
-
-module:
-  imports:
-    - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify-cms
-    - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify
-    - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-reveal
-    - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy/v5
-
-############################
-## ADVANCED
-############################
-
-enableGitInfo: false
-summaryLength: 30
-paginate: 10
-enableEmoji: true
 enableRobotsTXT: true
-footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$, .DS_Store]
+enableEmoji: true
+summaryLength: 30
+
 permalinks:
   event: '/event/:slug/'
   tags: '/tag/:slug/'
   categories: '/category/:slug/'
-  publication_types: '/publication-type/:slug/'
-disableAliases: true
-outputs:
-  home: [HTML, RSS, JSON, WebAppManifest, headers, redirects]
-  section: [HTML, RSS]
-imaging:
-  resampleFilter: lanczos
-  quality: 100
-  anchor: smart
-timeout: 600000
+
 taxonomies:
   tag: tags
   category: categories
-  publication_type: publication_types
-  author: authors
+
+outputs:
+  home: [HTML, RSS]
+  section: [HTML, RSS]
+
 markup:
-  _merge: deep
-related:
-  threshold: 80
-  includeNewer: true
-  toLower: true
-  indices:
-    - name: tags
-      weight: 100
-    - name: categories
-      weight: 70
-security:
-  _merge: deep
-sitemap:
-  _merge: deep
-minify:
-  _merge: deep
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: true
+
+imaging:
+  resampleFilter: lanczos
+  quality: 82
+  anchor: smart
+
+ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$, .DS_Store]
+
+# Old pages the new site does not show.
+# The files stay in the repo; they just aren't built.
+cascade:
+  - _target: {path: '/authors'}
+    _build: {render: never, list: never, publishResources: false}
+  - _target: {path: '/authors/**'}
+    _build: {render: never, list: never, publishResources: false}
+  - _target: {path: '/zArchived Content'}
+    _build: {render: never, list: never, publishResources: false}
+  - _target: {path: '/zArchived Content/**'}
+    _build: {render: never, list: never, publishResources: false}
+
+params:
+  description: 'Timothy Rosenberg teaches saxophone at Stetson University and directs its summer saxophone workshop. He also performs, builds small software and writes.'
+  author: 'Timothy Rosenberg'
+  # The sentence in the green footer on every page. Markdown is fine.
+  footer: "This site is mine. No tracking, no analytics, no cookies. The only way I hear from you is if you [write to me](/contact/). Blog buddies, like it's 1997."
+  license: 'CC BY-NC-ND 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
+
+# Links in the green bar at the top. On inner pages they point back to the homepage sections.
+menus:
+  main:
+    - {name: 'On the desk', url: '/#desk', weight: 10}
+    - {name: 'Teaching', url: '/#teaching', weight: 20}
+    - {name: 'Workshop', url: '/#workshop', weight: 30}
+    - {name: 'Playing', url: '/#playing', weight: 40}
+    - {name: 'Making', url: '/#making', weight: 50}
+    - {name: 'Writing', url: '/#writing', weight: 60}
+    - {name: 'CV', url: '/#cv', weight: 70}

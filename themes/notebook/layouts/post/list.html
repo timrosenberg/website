@@ -1,0 +1,22 @@
+{{ define "main" }}
+<main id="content" class="wrap page post">
+<section class="sec sec--last post-sec" aria-labelledby="writing-h">
+<div class="post-meta">
+<h1 id="writing-h" class="post-back">Writing</h1>
+</div>
+<div class="post-body">
+{{ with site.Data.writing.lead }}<p class="lead post-list-lead">{{ partial "md.html" . }}</p>{{ end }}
+<ol class="entries">
+{{ range .Pages.ByDate.Reverse }}
+{{ $dek := .Params.subtitle | default .Params.description | default .Params.summary }}
+<li class="entry"><a href="{{ .RelPermalink }}">
+{{ if not .Date.IsZero }}<time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</time>{{ end }}
+<span class="entry-title">{{ .Title }}</span>
+{{ with $dek }}<span class="entry-dek">{{ partial "md.html" . }}</span>{{ end }}
+</a></li>
+{{ end }}
+</ol>
+</div>
+</section>
+</main>
+{{ end }}

@@ -4,6 +4,7 @@ date: 2025-07-27
 tags: ["workshop", "saxophone", "education", "Stetson"]
 categories: ["Blog"]
 draft: false
+summary: "A recap."
 ---
 
 The 2025 Stetson Saxophone Workshop took place this June on our campus in DeLand. It brought together middle and high school students from across the region for a week of focused music-making, centered around a single idea: movie musicals.

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en-us" }}">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body class="{{ if .IsHome }}home{{ else }}inner{{ end }}">
+<a class="skip" href="#content">Skip to content</a>
+{{ block "header" . }}{{ partial "nav.html" . }}{{ end }}
+{{ block "main" . }}{{ end }}
+{{ partial "footer.html" . }}
+{{ partial "video-dialog.html" . }}
+{{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+</body>
+</html>

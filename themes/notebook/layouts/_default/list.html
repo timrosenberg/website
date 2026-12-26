@@ -1,0 +1,13 @@
+{{ define "main" }}
+<main id="content" class="wrap page">
+<header class="article-head">
+<h1>{{ if eq .Kind "term" }}Tagged “{{ .Title }}”{{ else }}{{ .Title }}{{ end }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+</header>
+<div class="post-list post-list--page">
+{{ range .Pages.ByDate.Reverse }}
+<a href="{{ .RelPermalink }}"><span>{{ .Title }}{{ if eq .Kind "term" }} <span class="muted">({{ len .Pages }})</span>{{ end }}</span>{{ if not .Date.IsZero }}<span class="muted">{{ partial "apdate.html" (dict "date" .Date "day" (eq .Section "event")) }}</span>{{ end }}</a>
+{{ end }}
+</div>
+</main>
+{{ end }}

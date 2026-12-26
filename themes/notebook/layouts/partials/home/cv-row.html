@@ -1,0 +1,8 @@
+<div class="cv-row">
+{{ with resources.Get (printf "images/seals/%s" .seal) }}{{ $i := .Resize "128x png" }}<img src="{{ $i.RelPermalink }}" width="64" height="64" loading="lazy" alt="{{ $.seal_alt }}">{{ end }}
+<div class="cv-text">
+<span>{{ .title }}</span>
+<span class="muted">{{ .where }}</span>
+{{ with .text }}<span class="muted">{{ partial "md.html" . }}</span>{{ end }}
+</div>
+</div>

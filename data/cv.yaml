@@ -1,0 +1,28 @@
+# CV section. seal is a file in assets/images/seals/.
+experience:
+  - title: 'Visiting Assistant Professor of Saxophone'
+    where: 'Stetson University, DeLand, FL · Aug. 2022 to present'
+    text: 'Saxophone, chamber music, jazz ensemble, improvisation, music technology, recording and streaming.'
+    seal: stetson-seal.png
+    seal_alt: 'Stetson University seal'
+  - title: 'Adjunct Instructor of Saxophone'
+    where: 'Bethune-Cookman University, Daytona Beach, FL · Aug. 2016 to May 2022'
+    text: 'Taught saxophone lessons and chamber music.'
+    seal: bcu-seal.png
+    seal_alt: 'Bethune-Cookman University seal'
+  - title: 'Course Director of Music Business'
+    where: 'Full Sail University, Winter Park, FL · March 2012 to Aug. 2023'
+    text: 'Taught *Talent Evaluation for A&R* and other courses in Music Business.'
+    seal: full-sail-university-seal.png
+    seal_alt: 'Full Sail University seal'
+  - title: 'Assistant Professor of Saxophone (sabbatical replacement)'
+    where: 'Ithaca College, Ithaca, NY · Aug. 2010 to Aug. 2011'
+    text: 'Taught saxophone lessons and chamber music.'
+    seal: ithaca-college-seal.png
+    seal_alt: 'Ithaca College seal'
+education:
+  - {title: 'DMA, Saxophone Performance', where: 'Michigan State University · 2010', seal: msu-seal.png, seal_alt: 'Michigan State University seal'}
+  - {title: 'MM, Saxophone Performance', where: 'Michigan State University · 2008', seal: msu-seal.png, seal_alt: 'Michigan State University seal'}
+  - {title: 'BM, Music Performance and Education', where: 'Ithaca College · 2005', seal: ithaca-college-seal.png, seal_alt: 'Ithaca College seal'}
+# A line under Education. Markdown is fine.
+more: '[See the full record](/record/) of conferences and concerts.'

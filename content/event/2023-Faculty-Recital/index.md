@@ -1,49 +1,33 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: "Faculty Recital: Music for Tenor Saxophone by Diverse Composers"
-event: Faculty Recital
-event_url: https://www.youtube.com/live/EjE0pUY3i5w?feature=share
-location: Stetson University
+location: Lee Chapel, Stetson University
 address:
-  street:
   city: DeLand
   region: FL
-  postcode:
-  country:
-summary: I performed works by composers from under-represented groups for tenor saxophone. This was my first recital entirely on tenor saxophone, which came about because I bought a new one! (YTS-875EX Custom, if you must know.)
-abstract:
-
-# Talk start and end times.
-#   End time can optionally be hidden by prefixing the line with `#`.
-date: 2023-02-21T19:30:00-04:00
-#date_end: 
-all_day: false
-
-# Schedule page publish date (NOT event date).
-publishDate: 2023-05-18T17:54:54-04:00
-
-authors: []
+summary: "This recital featured music for tenor saxophone by Samuel Coleridge-Taylor, Betsy Jolas, Ida Gotkovsky, Emma O'Halloran and Steven Banks. It was my first recital entirely on tenor saxophone, which came about because I bought a new one! (YTS-875EX Custom, if you must know.)"
+date: 2023-02-21T19:30:00-05:00
+publishDate: 2023-05-18T20:16:18-04:00
 tags: [Performances]
-
-# Is this a featured event? (true/false)
-featured: true
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
-image:
-  caption: ""
-  focal_point: "smart"
-  preview_only: false
-
-# Custom links (optional).
-#   Uncomment and edit lines below to show custom links.
-links:
-- name: Watch on YouTube
-  url: https://www.youtube.com/live/EjE0pUY3i5w
-  icon_pack: fab
-  icon: youtube
-share: false
+record_label: Concert
+featured_alt: "Poster for Music by Diverse Composers, a tenor saxophone recital in Lee Chapel"
 ---
-<iframe width="720" height="405" src="https://www.youtube.com/embed/EjE0pUY3i5w?start=1434" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### Program
+
+Timothy Rosenberg, tenor saxophone  
+Kristie Born, piano
+
+- Samuel Coleridge-Taylor, _Romance_, Op. 39, arr. Christopher Creviston
+- Betsy Jolas, _Épisode Quatrième_
+- Ida Gotkovsky, _Incandescence_
+  - I. Lyrique
+  - II. Andante
+  - III. Final
+- Emma O'Halloran, _Drip_
+- Steven Banks, _Come As You Are_
+  - I. Lift My Eyes
+  - II. Times of the Storm
+  - III. Strength of My Life
+  - IV. Lift My Hands
+
+{{< video-button url="https://www.youtube.com/live/EjE0pUY3i5w?t=1040" >}}Watch the recital on YouTube{{< /video-button >}}

@@ -1,0 +1,21 @@
+{{ define "main" }}
+<main id="content" class="wrap page">
+<article class="article">
+<header class="article-head">
+{{ with .Section }}<a class="crumb" href="/{{ . }}/">{{ with site.GetPage (printf "/%s" .) }}{{ .Title }}{{ end }}</a>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ with .Params.subtitle }}<p class="article-sub">{{ partial "md.html" . }}</p>{{ end }}
+{{ if not .Date.IsZero }}<p class="article-date muted">{{ partial "apdate.html" (dict "date" .Date "day" true) }}</p>{{ end }}
+</header>
+{{ block "article_top" . }}
+{{ $show := true }}{{ with .Params.image }}{{ if .preview_only }}{{ $show = false }}{{ end }}{{ end }}
+{{ if $show }}{{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "1440x jpg q82" }}<figure class="article-image"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="">{{ with $.Params.image.caption }}<figcaption>{{ partial "md.html" . }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+{{ end }}
+<div class="prose">
+{{ .Content }}
+</div>
+{{ block "article_end" . }}{{ end }}
+{{ with .Params.tags }}<p class="tags muted">{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ (printf "/tag/%s/" (urlize $t)) }}">{{ $t }}</a>{{ end }}</p>{{ end }}
+</article>
+</main>
+{{ end }}

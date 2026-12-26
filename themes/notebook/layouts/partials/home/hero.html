@@ -1,0 +1,16 @@
+{{ with .Params.hero }}
+<header id="top" class="hero wrap">
+<div class="hero-text">
+<h1>{{ .title }}</h1>
+<p class="hero-lead">{{ partial "md.html" .lead }}</p>
+{{ with .aside }}<p class="hero-aside">{{ partial "md.html" . }}</p>{{ end }}
+</div>
+{{ with resources.Get .image }}
+{{ $img := .Fill "680x850 jpg q85 top" }}
+{{ $img2 := .Fill "340x425 jpg q85 top" }}
+<figure class="hero-photo">
+<img src="{{ $img.RelPermalink }}" srcset="{{ $img2.RelPermalink }} 340w, {{ $img.RelPermalink }} 680w" sizes="(max-width: 600px) 80vw, 340px" width="340" height="425" alt="{{ $.Params.hero.image_alt }}">
+</figure>
+{{ end }}
+</header>
+{{ end }}

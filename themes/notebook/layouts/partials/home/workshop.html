@@ -1,0 +1,24 @@
+{{ with site.Data.workshop }}
+<section id="workshop" class="sec" aria-labelledby="workshop-h">
+{{ partial "home/section-open.html" (dict "id" "workshop" "title" "Workshop") }}
+<div class="sec-body">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+{{ with .note }}<p class="note">{{ partial "md.html" . }}</p>{{ end }}
+<div class="ssw-grid">
+{{ range $i, $y := .years }}
+<div class="ssw-card">
+{{ if .teaser }}
+{{ partial "home/teaser-2027.html" . }}
+{{ else }}
+<div class="ssw-shirt{{ if .border }} has-border{{ end }}" style="background: {{ .bg | default "#FFFFFF" | safeCSS }}">
+{{ with resources.Get (printf "images/shirts/%s" .shirt) }}{{ $img := .Resize "600x jpg q82" }}<img src="{{ $img.RelPermalink }}" width="600" height="600" loading="lazy" alt="{{ $y.text | markdownify | plainify }} shirt design, {{ $y.year }}"{{ if eq $y.fit "contain" }} class="fit-contain"{{ end }}>{{ end }}
+</div>
+{{ end }}
+<span class="ssw-year{{ if eq $i 0 }} is-current{{ end }}">{{ .year }}</span>
+<span class="ssw-theme">{{ if .link }}<a href="{{ .link }}">{{ partial "md.html" .text }}{{ with .link_note }} <span class="muted">· {{ . }}</span>{{ end }}</a>{{ else }}{{ partial "md.html" .text }}{{ end }}</span>
+</div>
+{{ end }}
+</div>
+</div>
+</section>
+{{ end }}

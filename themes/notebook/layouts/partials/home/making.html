@@ -1,0 +1,33 @@
+{{ with site.Data.making }}
+<section id="making" class="sec" aria-labelledby="making-h">
+{{ partial "home/section-open.html" (dict "id" "making" "title" "Making") }}
+<div class="sec-body">
+<p class="lead">{{ partial "md.html" .lead }}</p>
+{{ range .apps }}{{ $a := . }}
+<div class="app app--{{ .shot_style | default "page" }}">
+{{ with resources.Get (printf "images/apps/%s" .shot) }}{{ $w := cond (eq $a.shot_style "phone") 400 840 }}{{ $img := .Resize (printf "%dx jpg q82" $w) }}<img class="app-shot" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="{{ $a.shot_alt }}">{{ end }}
+<div class="app-text">
+<div class="app-head">
+{{ if .icon }}
+<div class="app-name">{{ with resources.Get (printf "images/apps/%s" .icon) }}{{ $i := . }}{{ if gt .Width 160 }}{{ $i = .Resize "160x png" }}{{ end }}<img class="app-icon{{ with $a.icon_style }} app-icon--{{ . }}{{ end }}" src="{{ $i.RelPermalink }}" width="64" height="64" alt="{{ $a.icon_alt }}">{{ end }}<span>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span></div>
+{{ else }}
+<a class="app-title-link" href="{{ .url }}">{{ .name }}</a>
+{{ end }}
+</div>
+<p class="app-sub">{{ partial "md.html" .subtitle }}</p>
+{{ range .text }}<p class="note">{{ partial "md.html" . }}</p>{{ end }}
+{{/* more.post: link to the post whose front matter has introduces: <value>, only once that post is in the build. */}}
+{{ $more := "" }}{{ $moreLabel := "" }}
+{{ with .more }}{{ if .url }}{{ $more = .url }}{{ $moreLabel = .label }}{{ else if .post }}{{ range first 1 (where (where site.RegularPages "Section" "post") "Params.introduces" $a.more.post) }}{{ $more = .RelPermalink }}{{ $moreLabel = $a.more.label | default .Title }}{{ end }}{{ end }}{{ end }}
+{{ if or .button $more }}
+<div class="app-actions">
+{{ with .button }}{{ $badge := "" }}{{ if eq .badge "app-store" }}{{ $badge = resources.Get "images/app-store-badge.svg" }}{{ end }}{{ if $badge }}<a class="app-store-badge" href="{{ .url }}"><img src="{{ $badge.RelPermalink }}" width="144" height="48" alt="Download on the App Store"></a>{{ else }}<a class="btn" href="{{ .url }}">{{ .label }}</a>{{ end }}{{ end }}
+{{ with $more }}<a class="acc-link" href="{{ . }}">{{ $moreLabel }}</a>{{ end }}
+</div>
+{{ end }}
+</div>
+</div>
+{{ end }}
+</div>
+</section>
+{{ end }}

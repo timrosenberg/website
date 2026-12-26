@@ -1,0 +1,9 @@
+<section id="desk" class="desk wrap" aria-labelledby="desk-h">
+<div class="desk-head"><h2 id="desk-h">On the desk</h2></div>
+{{ range site.Data.desk.entries }}
+<div class="desk-entry{{ if .placeholder }} is-placeholder{{ end }}">
+<div class="desk-meta"><span class="desk-date">{{ .date }}</span><span class="lbl">{{ .label }}</span>{{ with .context }}<span class="desk-context">{{ partial "md.html" . }}</span>{{ end }}</div>
+<div class="desk-text">{{ partial "md.html" .text }}</div>
+</div>
+{{ end }}
+</section>
