@@ -1,49 +1,24 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: "A Night of Music by Black Composers"
-event: A Night of Music by Black Composers
-event_url: https://www.youtube.com/live/za35RX7QuHI
-location: Stetson University
+location: Lee Chapel, Stetson University
 address:
-  street:
   city: DeLand
   region: FL
-  postcode:
-  country:
-summary: In celebration of Black History Month I performed Samuel Coleridge Taylor's _Romance in G Major_ with Kristie Born. The _Romance in G Major_ was first published in 1900, when Samuel was 25 years old, as a piece for violin and orchestra.
-abstract:
-tags: [Performances]
-
-# Talk start and end times.
-#   End time can optionally be hidden by prefixing the line with `#`.
-date: 2023-02-07T19:30:00-04:00
-# date_end: 2023-05-18T20:16:18-04:00
-all_day: false
-
-# Schedule page publish date (NOT event date).
+summary: "In celebration of Black History Month, I performed Samuel Coleridge-Taylor's _Romance_, Op. 39, on tenor saxophone with Kristie Born."
+date: 2023-02-07T19:30:00-05:00
 publishDate: 2023-05-18T20:16:18-04:00
-
-# Is this a featured event? (true/false)
-featured: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
-
-# Custom links (optional).
-#   Uncomment and edit lines below to show custom links.
-links:
-- name: Watch on YouTube
-  url: https://www.youtube.com/live/za35RX7QuHI
-  icon_pack: fab
-  icon: youtube
-share: false
+tags: [Performances]
+featured_alt: "Poster for A Night of Music by Black Composers, February 7, in Lee Chapel"
 ---
-<iframe width="720" height="405" src="https://www.youtube.com/embed/za35RX7QuHI?start=1434" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-Samuel Coleridge-Taylor was a British composer, conductor, and political activist. Both of his parents were musicians, which led to Samuel entering the Royal College of Music at age 15. The _Romance in G Major_ was first published in 1900, when Samuel was 25 years old, as a piece for violin and orchestra. It was later released in an arrangement for violin and piano. Christopher Creviston created this arrangement for tenor saxophone and piano, showing off the range and tonal possibilities of the saxophone.
+### Program
+
+Samuel Coleridge-Taylor, _Romance_, Op. 39, arr. Christopher Creviston
+
+Kristie Born, piano
+
+{{< video-button url="https://www.youtube.com/live/za35RX7QuHI" >}}Watch the concert on YouTube{{< /video-button >}}
+
+### About the piece
+
+Samuel Coleridge-Taylor (1875-1912) was a British composer and conductor. He entered the Royal College of Music at age 15. The _Romance in G major_ was first published in 1900 as a piece for violin and orchestra. Christopher Creviston arranged it for tenor saxophone and piano, showing off the range and tonal possibilities of the saxophone.
