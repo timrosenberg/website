@@ -4,8 +4,9 @@ location: Lee Chapel, Stetson University
 address:
   city: DeLand
   region: FL
+summary: "I performed Astor Piazzolla's _Tango Étude_ No. 3."
 date: 2024-08-23T19:30:00-04:00
 record_label: Concert
-# A line on the Record page only. No page of its own. Program to come from Tim.
+# A line on the Record page only. No page of its own.
 _build: {render: never, list: always, publishResources: false}
 ---
