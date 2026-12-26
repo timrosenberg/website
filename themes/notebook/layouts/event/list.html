@@ -24,6 +24,7 @@
 <span class="rec-title">{{ .Title | markdownify }}</span>
 <span class="rec-where">{{ partial "record-icon.html" $kind }}{{ $kind }}{{ with $where }} · {{ . }}{{ end }}</span>
 {{ with .Params.summary }}<span class="rec-dek">{{ partial "md.html" . }}</span>{{ else }}{{ with .Summary }}<span class="rec-dek">{{ . | plainify | truncate 220 }}</span>{{ end }}{{ end }}
+{{ if and .Params.video (not .RelPermalink) }}<a class="yt-btn rec-video" href="{{ .Params.video }}" data-video="{{ .Params.video }}">{{ partial "play-icon.html" }}<span>Play on YouTube</span></a>{{ end }}
 </span>
 {{ if .RelPermalink }}</a>{{ else }}</div>{{ end }}</li>
 {{ end }}

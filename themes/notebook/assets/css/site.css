@@ -149,6 +149,7 @@ h2 { font-family: var(--display); }
 .perf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; align-items: start; }
 .perf { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .perf .yt-btn { margin-top: 0; }
+.rec-video { align-self: flex-start; margin-top: 8px; font-size: 16px; }
 .perf-cover { display: block; width: 100%; }
 .perf-cover img { display: block; width: 100%; height: auto; }
 .perf-title { font-size: 20px; line-height: 1.4; }
