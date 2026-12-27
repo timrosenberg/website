@@ -1,7 +1,7 @@
 # Playing section. The performance cards come from the folders in content/project/
 # (newest first). In each folder, index.md sets card_title, card_note and youtube,
 # and featured.png is the cover.
-lead: 'I specialize in classical, avant-garde, jazz, and commercial music. I frequently perform with several ensembles, including the Hippocrene Saxophone Quartet, the Orlando Symphony Orchestra, and the Brevard Symphony Orchestra.'
+lead: 'I specialize in classical, avant-garde, jazz, and commercial music. I frequently perform with several ensembles, including the Hippocrene Saxophone Quartet, the Orlando Philharmonic, and the Brevard Symphony Orchestra.'
 
 coming_up:
   title: 'Coming up'
