@@ -139,6 +139,7 @@ h2 { font-family: var(--display); }
 .ssw-theme { font-size: 17px; line-height: 1.45; }
 .ssw-theme a { text-decoration: none; }
 .ssw-theme a:hover em, .ssw-theme a:hover .muted { color: var(--accent); }
+.ssw-photos { align-self: flex-start; font-size: 16px; line-height: 1.45; }
 .q27 .q27-mark { transform-box: view-box; transform-origin: 50px 74px; animation: q27rock 7s ease-in-out infinite; }
 .q27 .q27-sea { animation: q27drift 9s linear infinite; }
 .q27 .q27-slow { animation-duration: 14s; }

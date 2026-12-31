@@ -16,6 +16,7 @@
 {{ end }}
 <span class="ssw-year{{ if eq $i 0 }} is-current{{ end }}">{{ .year }}</span>
 <span class="ssw-theme">{{ if .link }}<a href="{{ .link }}">{{ partial "md.html" .text }}{{ with .link_note }} <span class="muted">· {{ . }}</span>{{ end }}</a>{{ else }}{{ partial "md.html" .text }}{{ end }}</span>
+{{ with .photos }}<a class="acc-link ssw-photos" href="{{ . }}" aria-label="Photos and videos, {{ $y.year }}">Photos and videos</a>{{ end }}
 </div>
 {{ end }}
 </div>
